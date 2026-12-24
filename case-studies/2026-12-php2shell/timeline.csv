@@ -1,0 +1,32 @@
+date,event,status,source
+2004-01-01,Stefan Esser discovers the first memory-limit-triggered PHP remote vulnerability; exploit not released,confirmed (researcher's own account),6
+2020-01-01,PHP bug #78876 reports OOM and temp-file leakage from long multipart variables; not treated as security,confirmed (bug tracker),6 17
+2024-06-01,OSTIF/Quarkslab audit of PHP rediscovers the OOM issue; exploitation unproven so the bug is not fixed,confirmed,6 17
+2026-06-22,OpenAI announces Patch the Planet; Calif later joins and selects PHP as a target,confirmed,6 22
+2026-07-30,Calif begins the PHP audit under Patch the Planet,claimed,6
+2026-08-01,Calif surfaces the first OOM-fatal and the first interruption point; RCE against WordPress follows,claimed,6
+2026-08-11,Calif reports the first bug to the PHP security team,claimed,6
+2026-08-14,Calif shares an RCE proof of concept with PHP,claimed,6
+2026-08-15,PHP confirms the proof of concept works,claimed,6
+2026-08-19,Wiz Research discovers the first PHP vulnerability with its AI tooling,claimed,7
+2026-08-20,Unauthenticated RCE confirmed against Drupal by Wiz,claimed,7
+2026-08-21,Unauthenticated RCE confirmed against WordPress by Wiz,claimed,7
+2026-08-21,Calif reports the second bug to PHP,claimed,6
+2026-08-24,Wiz reports its findings to the PHP security team,claimed,7
+2026-09-21,PHP acknowledges the Wiz reports and begins coordinated fix work,claimed,7
+2026-10-08,PHP publishes an advance notice of an upcoming critical security release,confirmed,23
+2026-10-17,AWS MadPot records a PHP2Shell exploitation attempt from anonymised infrastructure — four days before disclosure,confirmed (honeypot telemetry),12
+2026-10-20,CVE identifiers leak; PHP moves the release forward by one day,confirmed,10
+2026-10-21,PHP releases 8.5.12 8.4.27 8.3.36 and 8.2.35; public disclosure at about 13:30-14:00 UTC,confirmed,1 10 13
+2026-10-21,First public proof-of-concept code appears within hours of the embargo lifting,confirmed,12
+2026-10-23,PHP publishes an informational advisory for CVE-2026-115560 (session upload progress),confirmed,16
+2026-10-23,CISA updates its alert with a Sigma detection rule and partner guidance,confirmed,11
+2026-10-24,Honeypot operator confirms real RCE against three PHP 8.4.26 sensors with 35 shell events,claimed (operator telemetry),15
+2026-10-26,CISA adds CVE-2026-109618 and CVE-2026-109619 to the KEV catalog; FCEB remediation due 29 Oct,confirmed,11
+2026-10-26,PHP publishes updated Windows builds that fix a separate Brotli issue (CVE-2026-111497),confirmed,10
+2026-10-26,Dream Research reports a chain with CVE-2026-46300 (Fragnesia) used for root on 24 firewalls plus one management server,unverified (not independently confirmed),10
+2026-10-28,PHP developers confirm a SimpleXML crash regression in 8.4.27 and 8.5.12 tracked as php-src issue 24488,confirmed,10
+2026-11-19,PHP 8.5.13 and 8.6.0 fix GHSA-2fjv-p558-g82m (CVE-2026-129182) and GHSA-8mjj-2r7p-4hg2 (CVE-2026-129474),confirmed,18 19 23
+2026-12-01,NCSC-NL inventory reports 980 products tracked 211 vulnerable and 222 fixed,confirmed,14
+2026-12-17,PHP 8.5.14 and 8.6.1 fix GHSA-6mvj-rw88-vq2q (CVE-2026-151113) and GHSA-q3c8-9r63-7m6r (CVE-2026-150630),confirmed,20 21 23
+2026-12-23,This case study's lab reproduces the startup fatal on 8.4.26 and the patched build's 200 on the same request,observed (this lab),README lab

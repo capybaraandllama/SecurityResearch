@@ -1,0 +1,2 @@
+[Wed Dec 23 02:42:03.062166 2026] [php:error] [pid 335524:tid 335524] [client 127.0.0.1:46044] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 4202496 bytes) in Unknown on line 0
+[Wed Dec 23 02:42:03.146866 2026] [php:error] [pid 335524:tid 335524] [client 127.0.0.1:46050] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 6299648 bytes) in Unknown on line 0

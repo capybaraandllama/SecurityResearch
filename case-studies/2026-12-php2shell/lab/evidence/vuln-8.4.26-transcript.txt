@@ -1,0 +1,31 @@
+### build 8.4.26
+ 335447    5010 /home/ducker/.local/p2s/httpd/bin/httpd -f /home/ducker/.local/p2s/8.4.26/httpd.conf -k start
+ 335449  335447 /home/ducker/.local/p2s/httpd/bin/httpd -f /home/ducker/.local/p2s/8.4.26/httpd.conf -k start
+
+--- check
+GET / -> 200 OK
+  Server: Apache/2.4.72 (Unix) PHP/8.4.26
+  X-Powered-By: PHP/8.4.26
+  body: ok sapi=apache2handler php=8.4.26
+--- nested empty-file multipart, 3 attempts
+body 73698 bytes, boundary '----p2slab', 300 empty-upload parts at depth 40
+[1/1] 500 Internal Server Error in 0.01s (73698 bytes sent)
+body 73698 bytes, boundary '----p2slab', 300 empty-upload parts at depth 40
+[1/1] 500 Internal Server Error in 0.01s (73698 bytes sent)
+body 73698 bytes, boundary '----p2slab', 300 empty-upload parts at depth 40
+[1/1] 500 Internal Server Error in 0.01s (73698 bytes sent)
+--- single 8 MB field name (urlencoded)
+body 8000107 bytes, boundary '----p2slab', 24 empty-upload parts at depth 4
+[1/1] 500 Internal Server Error in 0.01s (8000107 bytes sent)
+--- real file part + 20 MB fill (session path)
+body 20004676 bytes, boundary '----p2slab', 24 empty-upload parts at depth 4
+[1/1] 500 Internal Server Error in 0.01s (20004676 bytes sent)
+--- workers after the run
+ 335447    5010 /home/ducker/.local/p2s/httpd/bin/httpd -f /home/ducker/.local/p2s/8.4.26/httpd.conf -k start
+ 335449  335447 /home/ducker/.local/p2s/httpd/bin/httpd -f /home/ducker/.local/p2s/8.4.26/httpd.conf -k start
+--- php fatals
+5
+--- segfaults
+0
+--- session files created before any script ran
+14

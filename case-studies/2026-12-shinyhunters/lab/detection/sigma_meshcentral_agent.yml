@@ -1,0 +1,41 @@
+title: MeshCentral agent installed on an application server
+id: 3f0a4be8-c8b4-4a0c-8184-bbffb87b6d50
+status: experimental
+description: >
+  The June 2026 ShinyHunters PeopleSoft campaign staged customised MeshCentral
+  agents on victim infrastructure to run administrative commands. MeshCentral
+  is legitimate software, so this rule is about context: an agent appearing on
+  a PeopleSoft web or application server, often with a java.exe or w3wp.exe
+  parent, or a service created outside a change window.
+references:
+  - https://cloud.google.com/blog/topics/threat-intelligence/shinyhunters-targets-education-sector-oracle-exploit
+author: SecurityResearch case studies
+date: 2026/12/23
+tags:
+  - attack.command_and_control
+  - attack.t1219
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  agent_process:
+    Image|endswith:
+      - '\meshagent.exe'
+      - '\MeshAgent.exe'
+  service_install:
+    Image|endswith: '\sc.exe'
+    CommandLine|contains:
+      - 'create Mesh Agent'
+      - 'create MeshCentral'
+  parent_is_server:
+    ParentImage|endswith:
+      - '\java.exe'
+      - '\w3wp.exe'
+      - '\httpd.exe'
+  selection:
+    condition: agent_process or (service_install and parent_is_server)
+  condition: selection
+falsepositives:
+  - Legitimate MeshCentral rollout by IT, normally announced and from a
+    management server, not an app server
+level: medium

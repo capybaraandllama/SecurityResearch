@@ -1,0 +1,28 @@
+# VM / lab artefacts — never commit these
+*.qcow2
+*.qcow
+*.vmdk
+*.vdi
+*.iso
+*.msu
+*.pcap
+*.pcapng
+*.ppm
+*.log
+*.jsonl
+!sample-iis-log.log
+!case-studies/2026-12-php2shell/lab/detection/sample-access.log
+!case-studies/2026-12-php2shell/lab/detection/sample-error.log
+!case-studies/2026-12-php2shell/lab/evidence/*.log
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.nemesiis_cache.json
+
+# editors / OS
+.DS_Store
+*.swp
+.idea/
+.vscode/

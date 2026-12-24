@@ -1,0 +1,52 @@
+# Suricata rules for NemesIIS (CVE-2026-142748).
+#
+# These are starting points, not coverage. Cisco Talos shipped Snort SIDs
+# 67593/67594/67595 (Snort2) and 301786/301787 (Snort3) for the same
+# activity - use those where you have them, and treat anything here as a
+# lab exercise in writing request-layer signatures.
+#
+# Deployment note: `http.uri` is the raw request URI in Suricata. If your
+# sensor or a fronting proxy decodes percent-escapes before inspection, the
+# %E2%80%9D literals will not match - in that case key on the decoded bytes
+# (pcre with \xe2\x80\x9d) or on the traversal shape alone.
+
+alert http any any -> any any ( \
+  msg:"NemesIIS CVE-2026-142748 exploit - cookieless prefix + unicode quote in path"; \
+  flow:established,to_server; \
+  http.uri; content:"(X("; nocase; fast_pattern; \
+  http.uri; content:"%E2%80%9D"; nocase; \
+  reference:cve,2026-142748; \
+  classtype:web-application-attack; sid:2026142748; rev:2;)
+
+alert http any any -> any any ( \
+  msg:"NemesIIS CVE-2026-142748 exploit - code injection via VB line pragma"; \
+  flow:established,to_server; \
+  http.uri; content:"ExternalSource"; nocase; \
+  http.uri; content:"Shared%20Sub%20New"; nocase; \
+  reference:cve,2026-142748; \
+  classtype:web-application-attack; sid:2026142749; rev:2;)
+
+alert http any any -> any any ( \
+  msg:"NemesIIS CVE-2026-142748 - traversal to WinSxS web-admin default.aspx"; \
+  flow:established,to_server; \
+  http.uri; content:"WinSxS"; nocase; \
+  http.uri; content:"aspnet_webadmin"; nocase; fast_pattern; \
+  http.uri; content:"default.aspx"; nocase; \
+  reference:cve,2026-142748; \
+  classtype:web-application-attack; sid:2026142750; rev:2;)
+
+alert http any any -> any any ( \
+  msg:"NemesIIS CVE-2026-142748 - triple-dot traversal with encoded line separator"; \
+  flow:established,to_server; \
+  http.uri; content:"%E2%80%A8"; nocase; \
+  http.uri; content:".../"; nocase; \
+  reference:cve,2026-142748; \
+  classtype:web-application-attack; sid:2026142751; rev:2;)
+
+# Response side: a vulnerable host echoes a marker header. Useful on a
+# honeypot segment or an internal tap, not on the perimeter.
+alert http any any -> any any ( \
+  msg:"NemesIIS - response carries injected marker header (possible compromised host)"; \
+  flow:established,to_client; \
+  http.header_names; content:"X-Marker"; nocase; \
+  classtype:web-application-attack; sid:2026142752; rev:1;)

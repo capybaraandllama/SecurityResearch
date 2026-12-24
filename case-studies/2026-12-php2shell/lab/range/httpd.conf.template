@@ -1,0 +1,47 @@
+# PHP2Shell lab range — Apache prefork + mod_php, single worker on purpose.
+# @PREFIX@ and @PHPVER@ are substituted by build-range.sh.
+ServerRoot "@PREFIX@/httpd"
+Listen @PORT@
+ServerName localhost
+PidFile "@PREFIX@/@PHPVER@/httpd.pid"
+ErrorLog "@PREFIX@/@PHPVER@/logs/error_log"
+LogLevel info
+
+LoadModule unixd_module "@PREFIX@/httpd/modules/mod_unixd.so"
+LoadModule mpm_prefork_module "@PREFIX@/httpd/modules/mod_mpm_prefork.so"
+LoadModule authz_core_module "@PREFIX@/httpd/modules/mod_authz_core.so"
+LoadModule dir_module "@PREFIX@/httpd/modules/mod_dir.so"
+LoadModule mime_module "@PREFIX@/httpd/modules/mod_mime.so"
+LoadModule log_config_module "@PREFIX@/httpd/modules/mod_log_config.so"
+LoadModule logio_module "@PREFIX@/httpd/modules/mod_logio.so"
+LoadModule php_module "@PREFIX@/mods/libphp-@PHPVER@.so"
+
+User @USER@
+Group @USER@
+
+PHPIniDir "@PREFIX@/@PHPVER@"
+
+# One worker: the exploit needs the second request to land on the same child.
+<IfModule mpm_prefork_module>
+    StartServers        1
+    MinSpareServers     1
+    MaxSpareServers     1
+    MaxRequestWorkers   1
+    MaxConnectionsPerChild 0
+</IfModule>
+
+DocumentRoot "@PREFIX@/@PHPVER@/htdocs"
+DirectoryIndex index.php
+<Directory "@PREFIX@/@PHPVER@/htdocs">
+    Require all granted
+    AllowOverride None
+</Directory>
+
+<FilesMatch "\.php$">
+    SetHandler application/x-httpd-php
+</FilesMatch>
+
+# LogFormat carries the fields the triage script wants: method, body size,
+# content type, user agent and the response's Set-Cookie header.
+LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\" ct=%{Content-Type}i cl=%{Content-Length}i sc=%{Set-Cookie}o" php2shell
+CustomLog "@PREFIX@/@PHPVER@/logs/access_log" php2shell

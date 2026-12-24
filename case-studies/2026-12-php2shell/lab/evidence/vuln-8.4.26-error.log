@@ -1,0 +1,5 @@
+[Wed Dec 23 02:42:00.782172 2026] [php:error] [pid 335449:tid 335449] [client 127.0.0.1:45980] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 20480 bytes) in Unknown on line 0
+[Wed Dec 23 02:42:00.844683 2026] [php:error] [pid 335449:tid 335449] [client 127.0.0.1:45982] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 20480 bytes) in Unknown on line 0
+[Wed Dec 23 02:42:00.906416 2026] [php:error] [pid 335449:tid 335449] [client 127.0.0.1:45984] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 20480 bytes) in Unknown on line 0
+[Wed Dec 23 02:42:00.983973 2026] [php:error] [pid 335449:tid 335449] [client 127.0.0.1:45990] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 2105344 bytes) in Unknown on line 0
+[Wed Dec 23 02:42:01.067501 2026] [php:error] [pid 335449:tid 335449] [client 127.0.0.1:46000] PHP Fatal error:  Allowed memory size of 16777216 bytes exhausted (tried to allocate 4197581 bytes) in Unknown on line 0

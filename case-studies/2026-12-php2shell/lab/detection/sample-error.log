@@ -1,0 +1,5 @@
+[Wed Oct 21 14:01:55.400000 2026] [php:error] [pid 4211:tid 4211] [client 198.51.100.23:51001] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 1048576 bytes) in Unknown on line 0
+[Wed Oct 21 14:01:56.100000 2026] [core:error] [pid 4212:tid 4212] AH00052: child pid 4211 exit signal Segmentation fault (11)
+[Wed Oct 21 14:02:40.900000 2026] [php:error] [pid 4220:tid 4220] [client 198.51.100.23:51022] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 20480 bytes) in Unknown on line 0
+[Wed Oct 21 14:04:12.500000 2026] [php:error] [pid 4223:tid 4223] [client 192.0.2.45:51200] PHP Warning:  Undefined array key "redirect" in /var/www/html/login.php on line 12
+[Wed Oct 21 14:06:02.100000 2026] [php:error] [pid 4225:tid 4225] [client 192.0.2.47:51340] PHP Fatal error:  Allowed memory size of 134217728 bytes exhausted (tried to allocate 2097152 bytes) in /var/www/html/index.php on line 41

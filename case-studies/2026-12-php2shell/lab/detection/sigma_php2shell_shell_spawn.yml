@@ -1,0 +1,52 @@
+title: Shell or Downloader Spawned by a PHP or Apache Worker (PHP2Shell)
+id: 3b7f0e0c-5f0a-4a5e-9a2c-6f1d8b7c4e11
+status: experimental
+description: >
+  A web server worker process starting a shell, downloader or scripting
+  interpreter. This is the process-layer signal for successful php2shell
+  exploitation (CVE-2026-109618, CVE-2026-109619) and for any webshell that
+  follows it. The exploit runs during request startup, so the parent is the
+  web worker itself, not an application process.
+references:
+  - https://github.com/php/php-src/security/advisories/GHSA-w8hw-w9fx-j79w
+  - https://github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp
+  - https://securitylabs.datadoghq.com/articles/php2shell-critical-vulnerabilities-in-php/
+  - https://github.com/0x4D31/honeypot-data/blob/main/reports/php2shell/2026-10-24-confirmed-rce.md
+author: SecurityResearch case study (php2shell)
+date: 2026/12/23
+tags:
+  - attack.execution
+  - attack.t1059.004
+  - cve.2026.109618
+  - cve.2026.109619
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  parent:
+    ParentImage|endswith:
+      - '/apache2'
+      - '/httpd'
+      - '/php-fpm'
+      - '/php-fpm8.2'
+      - '/php-fpm8.3'
+      - '/php-fpm8.4'
+      - '/php-fpm8.5'
+      - '/lsphp'
+  child:
+    Image|endswith:
+      - '/sh'
+      - '/bash'
+      - '/dash'
+      - '/busybox'
+      - '/curl'
+      - '/wget'
+      - '/nc'
+      - '/ncat'
+      - '/python3'
+      - '/perl'
+  condition: parent and child
+falsepositives:
+  - Applications that legitimately shell out from a request (image conversion, PDF tooling, backups). Baseline the command lines your application really produces before enabling this at high severity.
+  - Control panels and hosting stacks that run cron-like helpers under the same worker account instead of a separate process tree.
+level: high

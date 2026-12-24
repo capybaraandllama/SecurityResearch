@@ -1,0 +1,17 @@
+# PHP2Shell (CVE-2026-109618 / CVE-2026-109619) — request-layer rules.
+#
+# These are inspection rules for the request itself, which is the only layer
+# that sees the attack before PHP's parser does. They are written for the
+# documented tool behaviour; a custom client can evade every one of them, so
+# they are triage aids, not a control. See ../LAB-GUIDE.md for the validation
+# status: Suricata is not installed in the authoring environment, so these were
+# checked with validate_detections.py (structure, sids, keyword set) and NOT
+# with `suricata -T`.
+
+alert http any any -> any any (msg:"PHP2Shell CVE-2026-109619 multipart request with upload-progress field"; flow:established,to_server; http.method; content:"POST"; http.header; content:"multipart/form-data"; nocase; http.request_body; content:"name=\"PHP_SESSION_UPLOAD_PROGRESS\""; fast_pattern; classtype:web-application-attack; reference:cve,2026-109619; reference:url,github.com/php/php-src/security/advisories/GHSA-6wmf-4rv5-p3rp; metadata:created_at 2026_12_23, tag PHP2Shell; sid:2026122301; rev:1;)
+
+alert http any any -> any any (msg:"PHP2Shell public tool boundary shellflow-php2shell"; flow:established,to_server; http.header; content:"boundary=----shellflow-php2shell"; nocase; classtype:web-application-attack; reference:cve,2026-109618; metadata:created_at 2026_12_23, tag PHP2Shell; sid:2026122302; rev:1;)
+
+alert http any any -> any any (msg:"PHP2Shell session filename object-injection payload"; flow:established,to_server; http.request_body; content:"filename=\""; nocase; content:"|4F 3A|"; distance:0; within:80; classtype:web-application-attack; reference:cve,2026-115560; metadata:created_at 2026_12_23, tag PHP2Shell; sid:2026122303; rev:1;)
+
+alert http any any -> any any (msg:"PHP2Shell nested empty-file multipart memory pressure"; flow:established,to_server; http.method; content:"POST"; http.request_body; content:"filename=\"\""; nocase; pcre:"/files(\[[A-Za-z0-9_]{1,12}\]){4,}/"; classtype:web-application-attack; reference:cve,2026-109618; metadata:created_at 2026_12_23, tag PHP2Shell; sid:2026122304; rev:1;)

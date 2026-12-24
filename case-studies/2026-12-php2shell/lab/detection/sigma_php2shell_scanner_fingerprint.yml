@@ -1,0 +1,34 @@
+title: PHP2Shell Scanner Fingerprint - Multipart POST Without a User-Agent
+id: 9a41d6d8-2c4e-4b1f-8b57-0d2f6a1c7e33
+status: experimental
+description: >
+  Request-layer fingerprint seen in Zscaler Deception and the 0x4D31 honeypot
+  captures: multipart POSTs with no User-Agent, a ten-character boundary, and
+  five numbered q...=v query parameters on the memory-pressure request. This
+  identifies the 9bie-style tooling family, not the vulnerability: a custom
+  client can drop every one of these markers, so treat a hit as "someone is
+  running a public php2shell tool", not as "someone is exploiting us".
+references:
+  - https://www.zscaler.com/blogs/security-research/cve-2026-109618-and-cve-2026-109619-php-vulnerable-unauthenticated-rce
+  - https://github.com/0x4D31/honeypot-data/blob/main/reports/php2shell/2026-10-24-confirmed-rce.md
+author: SecurityResearch case study (php2shell)
+date: 2026/12/23
+tags:
+  - attack.reconnaissance
+  - cve.2026.109618
+logsource:
+  category: webserver
+detection:
+  post:
+    cs-method: 'POST'
+  no_agent:
+    cs-useragent:
+      - ''
+      - '-'
+  pressure_query:
+    cs-uri-query|re: '(q[0-9]{7}=v&){4,}q[0-9]{7}=v'
+  condition: post and (no_agent or pressure_query)
+falsepositives:
+  - Health checks and uptime monitors that send POST without a User-Agent.
+  - Load-test and API clients configured to suppress the agent header.
+level: medium

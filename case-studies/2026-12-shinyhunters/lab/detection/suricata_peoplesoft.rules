@@ -1,0 +1,39 @@
+# Suricata rules - Oracle PeopleSoft PSEMHUB (CVE-2026-35273) and the
+# /%50SEMHUB/ encoding workaround seen in September 2026.
+#
+# These match the request line bytes. If a fronting proxy normalises the URI
+# before inspection, key on the decoded form instead (or on the servlet
+# mapping). Test with: curl --path-as-is 'http://lab/PSEMHUB/hub'
+#
+# Sid range: local/experimental. Not a substitute for patching.
+
+alert http any any -> any any ( \
+  msg:"CVE-2026-35273 PeopleSoft PSEMHUB exploitation attempt (POST /PSEMHUB/hub)"; \
+  flow:established,to_server; \
+  http.method; content:"POST"; \
+  http.uri; content:"/PSEMHUB/hub"; nocase; fast_pattern; \
+  reference:cve,2026-35273; \
+  classtype:web-application-attack; sid:2026352730; rev:2;)
+
+alert http any any -> any any ( \
+  msg:"CVE-2026-35273 PeopleSoft PSEMHUB WAF bypass (URL-encoded %50SEMHUB)"; \
+  flow:established,to_server; \
+  http.method; content:"POST"; \
+  http.uri; content:"/%50SEMHUB/"; nocase; fast_pattern; \
+  reference:cve,2026-35273; \
+  classtype:web-application-attack; sid:2026352731; rev:2;)
+
+alert http any any -> any any ( \
+  msg:"CVE-2026-35273 PeopleSoft integration gateway POST (PSIGW HttpListeningConnector)"; \
+  flow:established,to_server; \
+  http.method; content:"POST"; \
+  http.uri; content:"/PSIGW/HttpListeningConnector"; nocase; fast_pattern; \
+  reference:cve,2026-35273; \
+  classtype:web-application-attack; sid:2026352732; rev:2;)
+
+alert http any any -> any any ( \
+  msg:"PeopleSoft PSEMHUB response (possible web shell delivery)"; \
+  flow:established,to_client; \
+  http.response_header; content:"Content-Type|3a| text/html"; nocase; \
+  http.uri; content:"/PSEMHUB/"; nocase; \
+  classtype:web-application-attack; sid:2026352733; rev:1;)

@@ -1,0 +1,58 @@
+title: NemesIIS - IIS worker spawns compiler or shell
+id: 8f1d4c62-77ab-4f3e-9c1d-2b6e5a0d7e11
+status: experimental
+description: >
+  ASP.NET compiles pages on first request. An unauthenticated NemesIIS
+  (CVE-2026-142748) exploit therefore shows up as w3wp.exe launching the
+  VB.NET compiler (vbc.exe) or the C# compiler (csc.exe), usually followed
+  by a shell within a second or two. Legitimate build or deploy tooling can
+  trigger the compiler pattern, so treat a compiler launch as suspicious and
+  a shell child of the same worker as confirmed.
+references:
+  - https://www.slcyber.io/research/nemesiis-writeup
+  - https://blog.talosintelligence.com/cve-2026-142748-nemesiis-exploitation
+author: SecurityResearch case studies
+date: 2026/12/23
+tags:
+  - attack.execution
+  - attack.t1059
+  - cve.2026-142748
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  worker:
+    ParentImage|endswith: '\w3wp.exe'
+  compiler:
+    Image|endswith:
+      - '\vbc.exe'
+      - '\csc.exe'
+  shell:
+    Image|endswith:
+      - '\cmd.exe'
+      - '\powershell.exe'
+      - '\pwsh.exe'
+      - '\whoami.exe'
+      - '\hostname.exe'
+      - '\net.exe'
+      - '\net1.exe'
+      - '\netstat.exe'
+      - '\ipconfig.exe'
+      - '\tasklist.exe'
+      - '\route.exe'
+      - '\certutil.exe'
+      - '\bitsadmin.exe'
+      - '\mshta.exe'
+      - '\wmic.exe'
+  selection_compiler:
+    worker: true
+    compiler: true
+  selection_shell:
+    worker: true
+    shell: true
+  condition: selection_compiler or selection_shell
+falsepositives:
+  - First load of a legitimate .aspx page (compiler) on a server that just
+    started, deployed, or had an application pool recycled
+  - Diagnostic or build agents running under an application pool identity
+level: high

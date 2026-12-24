@@ -1,0 +1,55 @@
+date,event,phase,target,group_claim,confirmed_status,source_ref
+2019-01-01,RaidForums active; future ShinyHunters members selling stolen data there,infrastructure,RaidForums,,confirmed forum activity,3
+2020-01-01,ShinyHunters formed as a financially motivated group based in France,formation,,,per US indictment,1
+2020-05-15,Mathway breach surfaces (~25M records); group lists 200M+ records from ~11 companies,breach,Mathway and others,"200M records, $500-$2,500 per dataset",Mathway confirmed,3
+2020-06-01,Nitro PDF breach (~77M records),breach,Nitro PDF,"77M records, ~$80k auction",confirmed later,3
+2020-07-21,386M records from 18 companies dumped free on RaidForums,leak,18 companies,386M records,confirmed dumps,3
+2020-07-25,Dave breach via Waydev supply chain (~7.5M),breach,Dave,7.5M records,confirmed,3
+2020-11-01,Animal Jam (~46M accounts) via compromised Slack token,breach,Animal Jam,46M accounts,confirmed,3
+2021-01-01,"Free dump wave: ~125M credentials, 10 databases",leak,"Pixlr, Bonobos, MeetMindful and others",125M records,confirmed,3
+2021-06-23,"Grand jury indicts Raoult, Bildstein, El Ahmadi (WDWA)",legal,,,indictment returned,1
+2021-08-01,AT&T dataset (70M) listed for sale,breach,AT&T,"70M records, ~$200k",AT&T denied sourcing; data resurfaced 2024,3
+2021-12-01,ABFRL breached; data dumped after ransom refused,extortion,ABFRL,5.4M records,confirmed dump,3
+2022-01-31,RaidForums founder arrested in UK,legal,,,confirmed,3
+2022-04-12,RaidForums seized (DOJ/Europol),legal,,,confirmed,3
+2022-05-31,Raoult arrested at Moroccan airport,legal,,,confirmed,12
+2023-01-26,"Raoult extradited to the US, arraigned in Seattle",legal,,,confirmed,12
+2023-03-15,BreachForums founder 'Pompompurin' arrested,legal,,,confirmed,3
+2023-06-01,BreachForums v2 relaunched with ShinyHunters as operator,infrastructure,BreachForums,,reported,3
+2023-09-01,Pizza Hut Australia: 30M+ order records claimed,breach,Pizza Hut Australia,"30M records, $300k demand","~193,000 customers",3
+2024-01-09,Raoult sentenced: 3 years + >$5M restitution,legal,,,sentenced,13
+2024-04-14,Snowflake intrusions begin (AT&T environment accessed),breach,Snowflake tenants,,confirmed by Mandiant,3
+2024-05-15,FBI seizes BreachForums v2; group restores via breachforums.st within a day,legal,,,confirmed,3
+2024-05-27,Ticketmaster: 560M records (1.3TB) listed for ~$500k,breach,Ticketmaster / Live Nation,560M records,"Live Nation confirmed incident, no count",3
+2024-05-30,Santander: ~30M customers listed for ~$2M,breach,Santander,30M customers,Santander confirmed breach,3
+2024-06-01,Mandiant: up to 165 Snowflake customers exposed,breach,Snowflake tenants,165 orgs,confirmed,3
+2024-07-12,AT&T discloses 110M customers' call/text metadata theft,breach,AT&T,,110M confirmed; ~$370k reportedly paid,3
+2024-10-30,Connor Moucka arrested in Canada,legal,,,confirmed,3
+2024-11-12,Moucka and Binns indicted over Snowflake campaign,legal,,,indictment unsealed,3
+2025-02-01,Kai West (IntelBroker) arrested in France,legal,,,confirmed; disclosed June 2025,3
+2025-05-15,Matthew Lane charged over PowerSchool extortion (adjacent),legal,,,charged; pleaded guilty Jun 2025,3
+2025-06-04,GTIG publishes UNC6040 vishing analysis; Google confirms own Salesforce instance hit,tradecraft,Google and others,,confirmed,4
+2025-06-23,"French BL2C arrests four handles: YuroSH, Hollow, Noct, Depressed",legal,,,confirmed,3
+2025-06-25,SDNY unseals charges against Kai West (~$25M damages),legal,,,confirmed,3
+2025-07-01,Qantas (5.7-6M) and Allianz Life (majority of 1.4M) confirm breaches,breach,"Qantas, Allianz Life",,confirmed,3
+2025-08-08,SLSH identity appears; shinysp1d3r RaaS teased,formation,,,reported,3
+2025-08-18,Salesloft Drift OAuth campaign: 700+ Salesforce orgs,supply-chain,700+ orgs,760 orgs claimed,Google confirmed 700+,3
+2025-09-12,FBI FLASH links Salesforce wave to UNC6040/UNC6395,detection,,,published,5
+2025-09-17,SLSH announces 'retirement' (assessed as theatrics),narrative,,,reported,3
+2025-10-03,"Dedicated Salesforce DLS lists 39-40 brands, ~1B records claimed",extortion,39-40 brands,~1B records,unconfirmed total,3
+2025-10-08,Salesforce publicly refuses to pay,response,Salesforce,,confirmed,3
+2025-10-09,US and French authorities seize BreachForums infrastructure,legal,,,confirmed,3
+2025-11-20,Gainsight OAuth abuse hits 200+ more Salesforce instances,supply-chain,200+ orgs,,reported,3
+2026-05-03,Canvas ransom letter published; data claimed 3.65TB / 275M records,extortion,Instructure / Canvas,275M records,company referenced 275M users,9
+2026-05-11,Instructure reaches agreement; data returned with 'shred logs',response,Instructure,,confirmed by company,9
+2026-05-15,"FBI PSA warns of harassment, family threats and swatting",detection,,,published,8
+2026-05-27,PeopleSoft CVE-2026-35273 exploited as a zero-day (to 9 June),breach,"100+ orgs, 68% higher ed",,Mandiant notified 100+,6
+2026-06-09,PeopleSoft victims listed on ShinyHunters DLS,extortion,,,reported,6
+2026-06-10,Oracle advisory and patch for CVE-2026-35273,response,,,published,6
+2026-08-01,Moucka pleads guilty over Snowflake campaign,legal,,,confirmed,2
+2026-09-10,Alleged murder-for-hire solicitation window (10-13 Sept),violence,El Mainy and Austin Larsen (targets),,alleged by Dutch prosecutors,2
+2026-09-15,Dutch police arrest Pepijn van der Stap ('Umbreon'),legal,,,confirmed,2
+2026-09-22,ShinyHunters claims FBI jobs-site breach; demands PSA retraction,claim,FBI,'almost all agents and applicants',unverified; FBI confirmed outage only,11
+2026-09-25,Mandiant reports renewed PeopleSoft exploitation via /%50SEMHUB/,tradecraft,dozens of orgs globally,,confirmed by Mandiant,7
+2026-10-01,Sekoia publishes six-year history,research,,,published,3
+2026-12-21,US unseals indictment of El Mainy and Lenoir; Dutch court keeps van der Stap in custody,legal,,,confirmed,1

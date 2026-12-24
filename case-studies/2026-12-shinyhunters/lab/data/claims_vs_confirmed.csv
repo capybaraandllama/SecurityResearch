@@ -1,0 +1,9 @@
+victim,year,claimed_records,confirmed_records,claimed_basis,confirmation_basis,victim_population,source_ref,note
+Pizza Hut Australia,2023,30000000,193000,leak-site claim (orders),company customer notification,,3,"claimed 1M+ customers; confirmed ~193k customers - units differ, treat ratio as indicative"
+Ticketmaster (Live Nation),2024,560000000,,BreachForums sale listing,"company confirmed incident, no record count",,3,asking price ~$500k for 1.3 TB
+Santander,2024,30000000,,sale listing,"company confirmed breach, no record count",,3,"customers in Spain, Chile, Uruguay"
+AT&T,2024,110000000,110000000,sale/extortion,company disclosure,,3,call and text metadata; ~$370k reportedly paid for deletion
+Qantas,2025,,6000000,,company disclosure (5.7-6M),,3,reported payment ~4 BTC
+Allianz Life,2025,,1400000,,company: majority of ~1.4M customers,,3,
+Salesforce campaign total,2025,1000000000,,leak-site total across 39-40 brands,not confirmed as a total,,3,Salesforce refused to pay; individual victims confirmed subsets
+Canvas / Instructure,2026,275000000,275000000,ransom letter and leak site,company statement referencing 275M users,,9,3.65 TB claimed; data returned with shred logs
