@@ -1,0 +1,12 @@
+action,hours,what_it_does,what_it_costs_the_business,notes
+Triage an alert,1,"Reads the alert, records a disposition",nothing,One alert per hour bought.
+Deep-dive an alert,3,"Pull logs, session data, packet capture for one alert",nothing,"Required to attribute, not just to see."
+Preserve evidence,2,"Image the server, export AD logs, hash everything",nothing,Must happen before containment or the story is lost.
+Contain one host or account,5,Disable the account or isolate the host,One store offline until cleaned,Reversible. Choose which.
+Rotate all vendor credentials,4,Disable and re-issue the vendor's access,Vendor cannot submit invoices this week,The vendor will escalate to your CFO.
+Turn on EDR block mode,2,"Change alert-only to block, fleet-wide",Risk of stopping POS on a false positive,The decision the real retailer left switched off.
+Hunt for new privileged accounts,2,Sweep AD for accounts created in the last 14 days,nothing,Answers B-A-6 even if nobody triaged it.
+Block or whitelist egress,6,Deny outbound FTP except to named hosts,Some vendor integrations break,Takes a full round; declare it early or not at all.
+Segment the vendor network,12,Spanning rounds: separate vendor access from the cardholder zone,Vendor loses remote support for a week,The structural fix. Cannot be done inside the game unless started in round 1.
+Notify card networks and counsel,4,Open the disclosure clock deliberately,Legal and PR exposure start now,Cheaper on your terms than theirs.
+Audit the vendor's access scope,3,Read what the vendor account can actually reach,nothing,"Settles Inject 4's contradiction with evidence, not opinion."

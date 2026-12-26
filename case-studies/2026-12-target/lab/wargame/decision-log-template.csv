@@ -1,0 +1,3 @@
+clock,round,cell,decision,owner,evidence_used,evidence_wanted,reversible,business_cost,review_at
+T+00:00,1,blue,example: triage B-A-3 before B-A-1 because it names a vendor account,SOC analyst 1,B-A-3 text,portal auth logs,yes,0h,T+01:00
+,,,,,,,,,

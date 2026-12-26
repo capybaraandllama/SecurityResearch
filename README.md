@@ -16,6 +16,7 @@ be executed has been executed.** If a step has not been run, it says so.
 | [`case-studies/2026-12-nemesiis/`](case-studies/2026-12-nemesiis/) | NemesIIS (CVE-2026-142748): pre-auth RCE in ASP.NET on .NET Framework via IIS, mass-exploited 9 Dec 2026 | Windows Server 2022 VM + check-only PoC + IIS honeypot + log triage |
 | [`case-studies/2026-12-shinyhunters/`](case-studies/2026-12-shinyhunters/) | ShinyHunters: a data-theft and extortion brand that outlived its founders — formation, business model, 2020–26 campaigns, US/French/Dutch prosecutions | Tabletop (vishing → extortion) + detection pack (Salesforce, Entra/Okta, PeopleSoft) + claim-verification tool; 14 archived sources |
 | [`case-studies/2026-12-php2shell/`](case-studies/2026-12-php2shell/) | PHP2Shell (CVE-2026-109618, CVE-2026-109619): pre-auth RCE in PHP's request startup, exploited before disclosure, 21 Oct 2026 | Apache mod_php A/B range (PHP 8.4.26 vs 8.4.27) + startup-OOM trigger + decoy + log triage, Sigma and Suricata; 23 archived sources |
+| [`case-studies/2026-12-target/`](case-studies/2026-12-target/) | Target 2013: a phished vendor credential, a flat cardholder network, and twelve days of unanswered anti-intrusion alerts — a case about response, not detection | Two-sided wargame (Red / Blue / White, five rounds, paper only) with organiser guide, answer key and adjudication tables; 10 archived sources |
 
 ## Layout
 
@@ -30,6 +31,12 @@ case-studies/<date>-<slug>/
     ├── detection/       triage script, Sigma, Suricata, hunting queries, sample logs
     └── vm/              unattended Windows build (autounattend + PowerShell)
 ```
+
+Not every case has an exploit. Where the incident was an abuse of legitimate
+access, the lab is a **paper wargame** with an organiser guide, a participant
+pack and an adjudication table — see `case-studies/2026-12-target/lab/wargame/`.
+A game still counts as hands-on: the participants make the decisions and get
+marked on them.
 
 ## How to use a case study
 

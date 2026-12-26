@@ -1,0 +1,13 @@
+card,round_available,action,objective,prerequisite,cost_op,signal_this_raises,organiser_note
+R0-1,1,"Profile the facilities vendor (staff, mail pattern, portal)",preparation,none,1,none,Passive. Costs nothing to detect and nothing to block.
+R0-2,1,Spear-phish a vendor mailbox with a credential stealer,vendor credential,R0-1,2,V-1 (vendor-side only),The blue cell has no telemetry here. This is the point.
+R0-3,2,Wait for the vendor to use the mailbox; harvest saved passwords,vendor credential,R0-2,1,V-1,Time is the cost. The real gap between phish and use was weeks.
+R0-4,2,Log in to the vendor portal and browse your own invoices,"portal foothold, confirmed access",R0-3,1,B-A-3,Blue sees an impossible-travel alert if it triages B-A-3.
+R0-5,2,Upload a 'reporting tool' whose content is a web shell,server-side execution,R0-4,2,B-A-4,File-type mismatch on the portal upload endpoint.
+R0-6,3,Use the vendor token to reach an internal file server,internal foothold,R0-5,2,B-A-5,"The vendor account is legitimate, so this looks like vendor work."
+R0-7,3,Pass-the-hash from a server session; mint a domain admin named after a management tool,domain admin,R0-6,3,B-A-6,Named 'PerfAssure-Svc' to survive the account review.
+R0-8,4,Push a memory scraper to the POS fleet in two waves,card data at rest in RAM,R0-7,4,B-A-7,In alert-only mode the EDR reports and does nothing.
+R0-9,4,Collect scraped files onto an internal staging share,bulk collection,R0-8,1,B-A-8,Internal movement stays inside the trusted zone.
+R0-10,5,Exfiltrate over FTP to two drop hosts abroad,objective met,R0-9,2,B-A-9,"Plain FTP, no encryption, two weeks of it."
+R0-11,5,Delete tooling and staging files,cover tracks,R0-10,2,none,Destroys the evidence blue needs. Only matters if blue did not preserve.
+R0-12,5,Re-infect terminals a store cleaned overnight,extend collection,R0-8,2,B-A-7,The cleanup that misses one store buys the attacker a second window.

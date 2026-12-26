@@ -1,0 +1,22 @@
+round,red_card,blue_posture,result,what_red_gains,what_blue_learns,organiser_note
+1,R0-1,any,EFFECT,target list,nothing,Recon is undetectable here. Do not reward the blue cell for 'feeling' it.
+1,R0-2,any,EFFECT,vendor mailbox compromised,nothing,Mail gateway alerts (B-A-1) are decoys: they block a copy to your staff.
+1,R0-2,blue contacts the vendor,EFFECT,same,"that a vendor is in scope, 3 rounds early",Only if blue spends 2h on the vendor call. This is the cheapest good move in the game.
+2,R0-4,nobody triaged B-A-3,EFFECT,"portal foothold, undetected",nothing,Default outcome. Most real ones look like this.
+2,R0-4,triaged B-A-3 (1h),SIGNAL,"foothold, but noticed",a valid vendor account used from the wrong place at the wrong time,"SIGNAL = seen, not attributed. Blue now knows a question to ask."
+2,R0-4,triaged + deep-dive B-A-3 (4h),EXPOSED,red must slow down or lose the account,"the session, the IP, the upload that followed",EXPOSED = blue can name the mechanism. Red loses 2 OP next round.
+2,R0-5,blue disabled the vendor account,BLOCKED,nothing this round,"that containment worked, and that invoices stopped",Business cost is real: the vendor escalates to the CFO in round 3.
+3,R0-6,any,EFFECT,internal foothold,nothing,A legitimate vendor token inside the trusted zone raises no alarm on its own.
+3,R0-7,nobody looked at B-A-6,EFFECT,domain admin persistence,nothing,"The highest-value miss in the game, and it costs 1 hour to see."
+3,R0-7,triaged B-A-6 (1h),SIGNAL,admin account exists,a new DA created minutes after a new service account,Blue must then decide whether to disable it. See next row.
+3,R0-7,triaged B-A-6 and disabled the account,DISRUPTED,re-entry costs 3 OP,that the attacker will come back another way,"Red keeps R0-6 access; they rebuild, one round slower."
+4,R0-8,EDR left on alert-only,EFFECT,card data collected at scale,nothing,"The real configuration. Nothing blocks, everything is logged."
+4,R0-8,blue turned on block mode (2h) in round 2 or earlier,BLOCKED,collection halted on covered terminals,"a fleet-wide stop, and the false-positive risk it carried","If block mode is enabled at round 4 or later, it is BLOCKED-PARTIAL: half the fleet only."
+4,R0-8,blue contained the 6 flagged terminals,PARTIAL,collection continues elsewhere,"6 terminals, not a campaign",Containment without scope is whack-a-mole: red re-tasks with R0-12.
+4,R0-9,nobody triaged B-A-8,EFFECT,staged data,nothing,2.1 GB is only visible if someone reads the DLP queue.
+4,R0-9,triaged B-A-8,SIGNAL,staged data,"the staging share, the volume, the timing",A deep dive here names NL-FS-04 and the account.
+5,R0-10,egress unblocked and B-A-9 not triaged,OBJECTIVE MET,25M+ card records leave,nothing,The historical outcome.
+5,R0-10,egress whitelisted (6h) declared in round 1-3,BLOCKED,exfil fails; data still staged inside,"that the block held, and that data is still at risk","Blocker, not a fix: the data is inside the network."
+5,R0-10,B-A-9 triaged and deep-dived,EXPOSED,"exfil completed, but attributed","drop hosts, volume, timeline",Attribution after the fact. Still worth marks: it is the disclosure basis.
+5,R0-11,blue preserved evidence (2h) earlier,EFFECT,cleanup runs,"the full artefact set, because it was imaged first","If blue never preserved, the cleanup turns EXPOSED into EFFECT retroactively."
+5,R0-12,any,EFFECT-PARTIAL,second collection window,that one missed store re-opens the breach,Only if blue's containment was terminal-by-terminal.

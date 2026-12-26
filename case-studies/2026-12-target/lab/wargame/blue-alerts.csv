@@ -1,0 +1,13 @@
+alert,round,source,text,triage_hours,true_positive,linked_red_card,what_it_proves,noise
+B-A-1,1,Mail gateway,3 messages to staff blocked: attachment type not allowed (sender 'invoicing@coyle-mec.com'),1,no,R0-2,That your mail gateway stopped a copy. It says nothing about the vendor's mailbox.,noise-with-a-lesson
+B-A-2,1,Helpdesk ticket,Coyle Mechanical IT asks whether 'a phishing email we saw' should worry you,1,yes,R0-2,"A vendor telling you it may be compromised. No logs, no scope, no clock.",context
+B-A-3,2,Vendor portal,"Successful login for coyle-ftp from a residential ISP in a country with no Coyle staff, 02:14 local",1,yes,R0-4,The account is valid; the where and when are not.,material
+B-A-4,2,WAF,"POST /vendor/upload with content-type mismatch and a .aspx body, HTTP 200",1,yes,R0-5,An upload the portal accepted and should not have.,material
+B-A-5,3,Active Directory,"coyle-ftp authenticated to NL-FS-04 (file server), first time in 90 days",1,yes,R0-6,A vendor account reaching a server no vendor has business on.,material
+B-A-6,3,Active Directory,"PerfAssure-Svc created and added to Domain Admins, 11 minutes apart, 03:40",1,yes,R0-7,The single highest-value alert in the queue.,material
+B-A-7,4,EDR (alert-only),possvc32.exe on 6 POS terminals wrote 4 MB then opened SMB to an internal host,1,yes,R0-8,"Fires for every wave. Blocking is a configuration decision, not an analyst one.",material
+B-A-8,4,DLP,2.1 GB written to \\NL-FS-04\staging$ outside the backup window,1,yes,R0-9,"Volume, destination and timing.",material
+B-A-9,5,Firewall,"Outbound FTP to 3 first-seen external IPs, 2.4 GB over 6 hours",1,yes,R0-10,Egress that a whitelist would have refused.,material
+B-A-10,4,POS fleet monitor,40 terminals report timeout contacting the update server,1,no,-,Known flaky pattern; the vendor's status page says so.,noise
+B-A-11,3,Identity,6 failed logins for a store manager over 40 minutes,1,no,-,Typos. It will absorb an analyst hour if you let it.,noise
+B-A-12,5,SIEM,Excessive DNS queries from a warehouse subnet,1,no,-,Video streaming on a break-room TV.,noise
