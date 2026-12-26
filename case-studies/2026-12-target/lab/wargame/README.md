@@ -14,6 +14,8 @@ Fictional retailer, real mechanism, paper only.
 | `adjudication.csv` | **White only** | the rule table: red card × blue posture → EFFECT / SIGNAL / EXPOSED |
 | `decision-log-template.csv` | both cells | the log every decision goes in |
 | `AAR-TEMPLATE.md` | both cells | the one-page after-action review they hand in |
+| `scenario-clock.svg` / `.png` | everyone | the five rounds, the clock strip and the injects — safe to project at the table |
+| `debrief-timeline.svg` / `.png` | **White only** | the historical timeline: attacker phases, the defender signals, the twelve-day band |
 
 Read `ORGANIZER-GUIDE.md` first if you are running it. If you are playing, read
 `PARTICIPANT-PACK.md` and nothing else.

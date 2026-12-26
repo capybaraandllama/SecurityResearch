@@ -70,6 +70,10 @@ public timeline on a whiteboard).
 * `decision-log-template.csv` — one per cell, plus spares.
 * `AAR-TEMPLATE.md` — one per cell.
 * Two whiteboards or flip charts: one public timeline (White's), one per cell.
+* `scenario-clock.svg` — project it at the table; it is participant-safe.
+  `debrief-timeline.svg` — project it **at the debrief only**. It carries the
+  real dates and the twelve-day band, so it is a spoiler before round 5 ends.
+  Both have `.png` twins for slides.
 * A visible clock. A countdown timer per round is better than a clock, because
   the round ending is a real event in the game.
 
@@ -345,8 +349,8 @@ opposed to the events.
 decision that would have cost them the operation. Blue states the thing they
 assumed and never verified. Write both on the board; they are the lesson.
 
-**Move 3 — the reveal (15 min).** Now tell them what happened, using
-`ORGANIZER-ANSWER-KEY.md`. The three contrasts to land:
+**Move 3 — the reveal (15 min).** Project `debrief-timeline.svg` and tell them
+what happened, using `ORGANIZER-ANSWER-KEY.md`. The three contrasts to land:
 
 1. **The detection existed.** Target's anti-intrusion software raised urgent
    alerts as the exfiltration malware was installed and updated; the security

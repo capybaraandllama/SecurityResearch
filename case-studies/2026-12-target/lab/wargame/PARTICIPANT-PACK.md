@@ -49,6 +49,9 @@ White cell, is the only thing that decides when a round ends.
 | 4 | Collection |
 | 5 | Exfiltration and disclosure |
 
+The same clock is drawn in `scenario-clock.svg`, which White will project: five
+rounds, the injects, and what each cell has to spend.
+
 **Two cells plus White.** White is the organiser: it adjudicates, injects
 events, keeps the clock and holds the ground truth. White does not answer
 questions the injects do not answer.

@@ -127,6 +127,9 @@ asset was the cards themselves, sold in batches [2][4].
 
 ## 4. Timeline for the debrief board
 
+The drawn version is `debrief-timeline.svg` (project it at the debrief, not
+before). The table below is the same sequence with its citations.
+
 | Date (2013–14) | Event | Cite |
 |---|---|---|
 | 12 Nov 2013 | First access to Target's internal network, per NYT | [2] |

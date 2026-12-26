@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 640" width="1240" height="640" role="img" aria-labelledby="t d">
+<title id="t">Target, 2013: nine weeks, twelve silent days</title>
+<desc id="d">Timeline from 12 November to 19 December 2013. Red bars show attacker phases. Blue dots are single dated events. An amber band marks 30 November to 12 December, when urgent alerts fired on every exfiltration-malware installation and no action was taken, ending when the Department of Justice notified Target.</desc>
+<rect width="1240" height="640" fill="#ffffff"/>
+<text x="48.0" y="46.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#16181d" font-weight="650" text-anchor="start" letter-spacing="0">Target, 2013 — nine weeks, twelve silent days</text>
+<text x="48.0" y="72.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">Attacker phases in red, defender signals in blue and amber. Sources and footnotes: references.md, timeline.csv.</text>
+<text x="275.1" y="90.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5c6570" font-weight="600" text-anchor="middle" letter-spacing="1.6">NOVEMBER</text>
+<text x="1029.2" y="90.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10" fill="#5c6570" font-weight="600" text-anchor="middle" letter-spacing="1.6">DECEMBER</text>
+<line x1="232" y1="112" x2="1180" y2="112" stroke="#d5dce6" stroke-width="1"/>
+<line x1="727.5" y1="108" x2="727.5" y2="462" stroke="#d5dce6" stroke-width="1" opacity="0.5"/>
+<line x1="275.1" y1="112" x2="275.1" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="275.1" y1="118" x2="275.1" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="275.1" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="middle" letter-spacing="0">10</text>
+<line x1="425.9" y1="112" x2="425.9" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="425.9" y1="118" x2="425.9" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="425.9" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="middle" letter-spacing="0">17</text>
+<line x1="576.7" y1="112" x2="576.7" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="576.7" y1="118" x2="576.7" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="576.7" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="middle" letter-spacing="0">24</text>
+<line x1="727.5" y1="112" x2="727.5" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="727.5" y1="118" x2="727.5" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="727.5" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="middle" letter-spacing="0">1</text>
+<line x1="878.4" y1="112" x2="878.4" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="878.4" y1="118" x2="878.4" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="878.4" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="middle" letter-spacing="0">8</text>
+<line x1="1029.2" y1="112" x2="1029.2" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="1029.2" y1="118" x2="1029.2" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="1029.2" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="middle" letter-spacing="0">15</text>
+<line x1="1180.0" y1="112" x2="1180.0" y2="118" stroke="#d5dce6" stroke-width="1"/>
+<line x1="1180.0" y1="118" x2="1180.0" y2="462" stroke="#d5dce6" stroke-width="1" stroke-dasharray="2 5" opacity="0.45"/>
+<text x="1180.0" y="104.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="end" letter-spacing="0">22</text>
+<rect x="706.0" y="124" width="258.5" height="336" fill="#f2c14e" opacity="0.15"/>
+<line x1="706.0" y1="124" x2="706.0" y2="462" stroke="#c07d0a" stroke-width="1.4"/>
+<line x1="964.5" y1="124" x2="964.5" y2="462" stroke="#c07d0a" stroke-width="1.4"/>
+<text x="214.0" y="163.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="550" text-anchor="end" letter-spacing="0">Vendor access</text>
+<line x1="232" y1="172" x2="1180" y2="172" stroke="#d5dce6" stroke-width="1" opacity="0.45"/>
+<rect x="382.8" y="158" width="581.7" height="15" rx="7.5" fill="#a8232c" opacity="0.92"/>
+<text x="973.5" y="170.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">15 Nov – 12 Dec</text>
+<text x="214.0" y="215.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="550" text-anchor="end" letter-spacing="0">Card collection (POS)</text>
+<line x1="232" y1="224" x2="1180" y2="224" stroke="#d5dce6" stroke-width="1" opacity="0.45"/>
+<rect x="641.4" y="210" width="387.8" height="15" rx="7.5" fill="#a8232c" opacity="0.92"/>
+<text x="1038.2" y="222.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">27 Nov – 15 Dec</text>
+<text x="214.0" y="267.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="550" text-anchor="end" letter-spacing="0">Staging + exfiltration</text>
+<line x1="232" y1="276" x2="1180" y2="276" stroke="#d5dce6" stroke-width="1" opacity="0.45"/>
+<rect x="706.0" y="262" width="323.2" height="15" rx="7.5" fill="#a8232c" opacity="0.92"/>
+<text x="1038.2" y="274.0" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">30 Nov – 15 Dec</text>
+<text x="214.0" y="319.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="550" text-anchor="end" letter-spacing="0">Defender signal</text>
+<line x1="232" y1="328" x2="1180" y2="328" stroke="#d5dce6" stroke-width="1" opacity="0.45"/>
+<text x="214.0" y="371.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="550" text-anchor="end" letter-spacing="0">Discovery</text>
+<line x1="232" y1="380" x2="1180" y2="380" stroke="#d5dce6" stroke-width="1" opacity="0.45"/>
+<text x="214.0" y="423.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="550" text-anchor="end" letter-spacing="0">Disclosure</text>
+<line x1="232" y1="432" x2="1180" y2="432" stroke="#d5dce6" stroke-width="1" opacity="0.45"/>
+<rect x="318.2" y="158" width="64.6" height="15" rx="3" fill="none" stroke="#a8232c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<line x1="318.2" y1="184" x2="382.8" y2="184" stroke="#a8232c" stroke-width="0.9" opacity="0.6"/>
+<text x="316.2" y="196.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#a8232c" font-weight="400" text-anchor="start" letter-spacing="0">12 Nov per the NYT; 15 Nov per Krebs's sources — both reported</text>
+<rect x="706.0" y="314" width="258.5" height="15" rx="7.5" fill="#c07d0a" opacity="0.28"/>
+<circle cx="662.9" cy="321.5" r="5.5" fill="#1f6feb"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" x="653.9" y="344.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1f6feb" font-weight="500" text-anchor="end" letter-spacing="0">28 Nov · endpoint AV flags the staging server</text>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" x="835.3" y="306.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#c07d0a" font-weight="600" text-anchor="middle" letter-spacing="0">30 Nov → 12 Dec · urgent alerts on every install and update — no action taken</text>
+<circle cx="964.5" cy="373.5" r="6.5" fill="#1f6feb"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" x="952.5" y="370.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#1f6feb" font-weight="600" text-anchor="end" letter-spacing="0">12 Dec · Department of Justice notifies Target</text>
+<circle cx="1093.8" cy="425.5" r="5.5" fill="#1f6feb"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" x="1083.8" y="421.5" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#1f6feb" font-weight="500" text-anchor="end" letter-spacing="0">18 Dec · Krebs publishes</text>
+<circle cx="1115.4" cy="425.5" r="5.5" fill="#1f6feb"/>
+<text paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round" x="1105.4" y="436.5" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#1f6feb" font-weight="500" text-anchor="end" letter-spacing="0">19 Dec · Target confirms 40M cards</text>
+<line x1="706.0" y1="486" x2="964.5" y2="486" stroke="#c07d0a" stroke-width="1.4"/>
+<line x1="706.0" y1="486" x2="706.0" y2="479" stroke="#c07d0a" stroke-width="1.4"/>
+<line x1="964.5" y1="486" x2="964.5" y2="479" stroke="#c07d0a" stroke-width="1.4"/>
+<text x="835.3" y="473.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13.5" fill="#c07d0a" font-weight="700" text-anchor="middle" letter-spacing="0">12 days</text>
+<text x="835.3" y="506.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="13" fill="#16181d" font-weight="550" text-anchor="middle" letter-spacing="0">the machines had it, and nobody read it</text>
+<rect x="48" y="547" width="26" height="11" rx="5.5" fill="#a8232c" opacity="0.92"/>
+<text x="84.0" y="556.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">attacker activity — bar length is the reported duration</text>
+<circle cx="404" cy="553" r="5.5" fill="#1f6feb"/>
+<text x="420.0" y="556.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">single dated event</text>
+<rect x="540" y="547" width="26" height="11" rx="5.5" fill="#c07d0a" opacity="0.30"/>
+<text x="576.0" y="556.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">signal present, nothing done</text>
+<rect x="760" y="547" width="26" height="11" rx="3" fill="none" stroke="#a8232c" stroke-dasharray="3 3"/>
+<text x="796.0" y="556.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">disputed date</text>
+<text x="48.0" y="596.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">Target's card window is 27 Nov – 15 Dec; first access is 12 Nov in the New York Times and 15 Nov in Krebs's sourcing. Both are 'reported', not confirmed.</text>
+<text x="48.0" y="614.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">The assigned case study (SIPA-21-0021) narrates this incident without the two bottom lanes: it does not mention the alerts, the AV hit, or how the company found out.</text>
+</svg>

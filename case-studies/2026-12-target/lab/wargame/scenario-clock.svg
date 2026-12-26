@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 556" width="1240" height="556" role="img" aria-labelledby="t d">
+<title id="t">Seven Days in November: the game clock</title>
+<desc id="d">A 200-minute schedule in five 25-minute rounds, showing what each round represents, the question it asks, and the events White injects at the end of each round.</desc>
+<rect width="1240" height="556" fill="#ffffff"/>
+<text x="48.0" y="44.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="25" fill="#16181d" font-weight="650" text-anchor="start" letter-spacing="0">Seven Days in November — the clock</text>
+<text x="48.0" y="70.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">Five rounds. White keeps time, and a round ends when White says it does. Nobody buys more hours.</text>
+<rect x="48" y="88" width="1144" height="46" rx="6" fill="#f6f8fb" stroke="#d5dce6"/>
+<line x1="60.0" y1="88" x2="60.0" y2="134" stroke="#d5dce6"/>
+<text x="67.0" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">0:00</text>
+<text x="67.0" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">rules·15</text>
+<line x1="136.4" y1="88" x2="136.4" y2="134" stroke="#d5dce6"/>
+<text x="143.4" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">0:15</text>
+<text x="143.4" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">briefs·15</text>
+<line x1="212.7" y1="88" x2="212.7" y2="134" stroke="#d5dce6"/>
+<text x="219.7" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">0:30</text>
+<text x="219.7" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">R1–2·50</text>
+<rect x="467.3" y="88" width="50.9" height="46" fill="#eef1f6"/>
+<line x1="467.3" y1="88" x2="467.3" y2="134" stroke="#d5dce6"/>
+<text x="474.3" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">1:20</text>
+<text x="474.3" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">break·10</text>
+<line x1="518.2" y1="88" x2="518.2" y2="134" stroke="#d5dce6"/>
+<text x="525.2" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">1:30</text>
+<text x="525.2" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">R3–5·75</text>
+<line x1="900.0" y1="88" x2="900.0" y2="134" stroke="#d5dce6"/>
+<text x="907.0" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">2:45</text>
+<text x="907.0" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">write-up·15</text>
+<line x1="976.4" y1="88" x2="976.4" y2="134" stroke="#d5dce6"/>
+<text x="983.4" y="107" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10.5" fill="#16181d" font-weight="650">3:00</text>
+<text x="983.4" y="123" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="9" fill="#5c6570">debrief·40</text>
+<rect x="48.0" y="140" width="216.0" height="258" rx="8" fill="#ffffff" stroke="#d5dce6"/>
+<path d="M48.0 148 a8 8 0 0 1 8 -8 h200.0 a8 8 0 0 1 8 8 v30 h-216.0 z" fill="#f6f8fb"/>
+<text x="62.0" y="157.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.3">ROUND 1</text>
+<text x="62.0" y="173.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="600" text-anchor="start" letter-spacing="0">Reconnaissance + delivery</text>
+<text x="62.0" y="202.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">How do you get in without</text>
+<text x="62.0" y="219.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">being seen?</text>
+<line x1="62.0" y1="246" x2="250.0" y2="246" stroke="#d5dce6"/>
+<text x="62.0" y="264.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.1">White injects</text>
+<rect x="60.0" y="276" width="192.0" height="40" rx="5" fill="#f2c14e" opacity="0.20" stroke="#f2c14e"/>
+<text x="68.0" y="291.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">end of round: the vendor</text>
+<text x="68.0" y="305.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">emails you</text>
+<rect x="276.0" y="140" width="216.0" height="258" rx="8" fill="#ffffff" stroke="#d5dce6"/>
+<path d="M276.0 148 a8 8 0 0 1 8 -8 h200.0 a8 8 0 0 1 8 8 v30 h-216.0 z" fill="#f6f8fb"/>
+<text x="290.0" y="157.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.3">ROUND 2</text>
+<text x="290.0" y="173.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="600" text-anchor="start" letter-spacing="0">Exploitation + installation</text>
+<text x="290.0" y="202.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">One credential becomes a</text>
+<text x="290.0" y="219.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">session.</text>
+<line x1="290.0" y1="246" x2="478.0" y2="246" stroke="#d5dce6"/>
+<text x="290.0" y="264.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.1">White injects</text>
+<text x="290.0" y="286.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">— nothing. Let them work.</text>
+<rect x="504.0" y="140" width="216.0" height="258" rx="8" fill="#ffffff" stroke="#d5dce6"/>
+<path d="M504.0 148 a8 8 0 0 1 8 -8 h200.0 a8 8 0 0 1 8 8 v30 h-216.0 z" fill="#f6f8fb"/>
+<text x="518.0" y="157.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.3">ROUND 3</text>
+<text x="518.0" y="173.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="600" text-anchor="start" letter-spacing="0">Control, privilege, lateral</text>
+<text x="518.0" y="202.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">The one-hour alert nobody</text>
+<text x="518.0" y="219.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">opens.</text>
+<line x1="518.0" y1="246" x2="706.0" y2="246" stroke="#d5dce6"/>
+<text x="518.0" y="264.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.1">White injects</text>
+<rect x="516.0" y="276" width="192.0" height="26" rx="5" fill="#f2c14e" opacity="0.20" stroke="#f2c14e"/>
+<text x="524.0" y="291.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">card network: fraud call</text>
+<rect x="516.0" y="310" width="192.0" height="26" rx="5" fill="#f2c14e" opacity="0.20" stroke="#f2c14e"/>
+<text x="524.0" y="325.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">journalist asks to confirm</text>
+<rect x="732.0" y="140" width="216.0" height="258" rx="8" fill="#ffffff" stroke="#d5dce6"/>
+<path d="M732.0 148 a8 8 0 0 1 8 -8 h200.0 a8 8 0 0 1 8 8 v30 h-216.0 z" fill="#f6f8fb"/>
+<text x="746.0" y="157.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.3">ROUND 4</text>
+<text x="746.0" y="173.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="600" text-anchor="start" letter-spacing="0">Collection</text>
+<text x="746.0" y="202.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">Access becomes data, at</text>
+<text x="746.0" y="219.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">scale.</text>
+<line x1="746.0" y1="246" x2="934.0" y2="246" stroke="#d5dce6"/>
+<text x="746.0" y="264.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.1">White injects</text>
+<rect x="744.0" y="276" width="192.0" height="40" rx="5" fill="#f2c14e" opacity="0.20" stroke="#f2c14e"/>
+<text x="752.0" y="291.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">vendor's lawyers</text>
+<text x="752.0" y="305.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">contradict your matrix</text>
+<rect x="960.0" y="140" width="216.0" height="258" rx="8" fill="#ffffff" stroke="#d5dce6"/>
+<path d="M960.0 148 a8 8 0 0 1 8 -8 h200.0 a8 8 0 0 1 8 8 v30 h-216.0 z" fill="#f6f8fb"/>
+<text x="974.0" y="157.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.3">ROUND 5</text>
+<text x="974.0" y="173.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12.5" fill="#16181d" font-weight="600" text-anchor="start" letter-spacing="0">Exfiltration + disclosure</text>
+<text x="974.0" y="202.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">When does the story leave</text>
+<text x="974.0" y="219.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">the building?</text>
+<line x1="974.0" y1="246" x2="1162.0" y2="246" stroke="#d5dce6"/>
+<text x="974.0" y="264.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#5c6570" font-weight="700" text-anchor="start" letter-spacing="1.1">White injects</text>
+<rect x="972.0" y="276" width="192.0" height="40" rx="5" fill="#f2c14e" opacity="0.20" stroke="#f2c14e"/>
+<text x="980.0" y="291.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">CEO: why are we still</text>
+<text x="980.0" y="305.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">trading?</text>
+<rect x="972.0" y="324" width="192.0" height="40" rx="5" fill="#f2c14e" opacity="0.20" stroke="#f2c14e"/>
+<text x="980.0" y="339.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">attorney general wants the</text>
+<text x="980.0" y="353.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">log</text>
+<rect x="48" y="416" width="1144" height="50" rx="8" fill="#f6f8fb" stroke="#d5dce6"/>
+<text x="64.0" y="436.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#a8232c" font-weight="700" text-anchor="start" letter-spacing="1.3">RED</text>
+<text x="64.0" y="454.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">10 OP a round, +3 carried</text>
+<text x="340.0" y="436.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#1f6feb" font-weight="700" text-anchor="start" letter-spacing="1.3">BLUE</text>
+<text x="340.0" y="454.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">14 analyst-hours a round, no carry-over</text>
+<text x="720.0" y="436.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="10.5" fill="#c07d0a" font-weight="700" text-anchor="start" letter-spacing="1.3">WHITE</text>
+<text x="720.0" y="454.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11.5" fill="#16181d" font-weight="400" text-anchor="start" letter-spacing="0">adjudicates EFFECT / SIGNAL / EXPOSED</text>
+<text x="48.0" y="500.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">Red writes its intent before Blue declares. Blue sees only what its own tools would show, never which card was played.</text>
+<text x="48.0" y="518.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">Everything on this page is in PARTICIPANT-PACK.md. The alert texts are not: White reads them, one round at a time.</text>
+<text x="48.0" y="536.0" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="11" fill="#5c6570" font-weight="400" text-anchor="start" letter-spacing="0">3 hours 20 minutes of play, then 40 minutes of debrief. The debrief is the point; the game is the evidence.</text>
+</svg>

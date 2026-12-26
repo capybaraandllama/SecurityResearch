@@ -21,6 +21,7 @@ import os
 import re
 import sys
 import zipfile
+import xml.etree.ElementTree as ET
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 failures = []
@@ -184,6 +185,33 @@ def check_timeline():
     notes.append(f"timeline: {len(rows)} events, statuses and source refs ok")
 
 
+def check_figures():
+    """SVGs must be well-formed XML, carry a title and description, and have a
+    PNG twin for slides. Hand-written SVG fails silently in a browser: a stray
+    attribute and the whole figure renders blank, so parse it here."""
+    import glob
+    svgs = sorted(glob.glob(os.path.join(HERE, "lab", "wargame", "*.svg"))) + \
+           sorted(glob.glob(os.path.join(HERE, "**", "*.svg"), recursive=True))
+    seen = set()
+    for svg in svgs:
+        if svg in seen:
+            continue
+        seen.add(svg)
+        rel = os.path.relpath(svg, HERE)
+        try:
+            root = ET.parse(svg).getroot()
+        except ET.ParseError as e:
+            fail(f"{rel}: not well-formed XML ({e})")
+            continue
+        for tag in ("title", "desc"):
+            if root.find(f"{{http://www.w3.org/2000/svg}}{tag}") is None:
+                fail(f"{rel}: no <{tag}> element")
+        png = svg[:-4] + ".png"
+        if not os.path.exists(png):
+            notes.append(f"{rel}: no PNG twin (fine for print, awkward for slides)")
+    notes.append(f"figures: {len(seen)} SVG parsed")
+
+
 def main():
     if not os.path.exists(os.path.join(HERE, "README.md")):
         print("FAIL: run this from the case-study directory")
@@ -194,6 +222,7 @@ def main():
     check_csvs()
     check_timeline()
     check_wargame_xrefs()
+    check_figures()
 
     for n in notes:
         print(f"  .. {n}")

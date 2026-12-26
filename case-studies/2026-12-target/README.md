@@ -157,7 +157,8 @@ This is the part the assigned case study omits and the reason this study exists:
 ## 5. Timeline
 
 Full machine-readable version with claim/confirmed status in
-[`timeline.csv`](timeline.csv).
+[`timeline.csv`](timeline.csv), and a drawn version in
+[`lab/wargame/debrief-timeline.svg`](lab/wargame/debrief-timeline.svg).
 
 | Date | Event |
 |---|---|
