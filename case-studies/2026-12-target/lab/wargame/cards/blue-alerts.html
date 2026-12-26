@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Alert deck — White only</title>
+<style>
+@page { size: A4; margin: 6mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; }
+.sheet {
+  display: grid;
+  grid-template-columns: repeat(3, 63.5mm);
+  grid-auto-rows: 88.9mm;
+  gap: 3mm;
+  page-break-after: always;
+  break-after: page;
+}
+.sheet:last-child { page-break-after: auto; break-after: auto; }
+.card {
+  position: relative;
+  width: 63.5mm; height: 88.9mm;
+  border: 0.3mm solid #e8d3ab;
+  border-radius: 2.6mm;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  break-inside: avoid;
+  background: #fff;
+}
+.top {
+  background: #fdf6ea;
+  padding: 2.6mm 3.4mm 2.2mm;
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 5.6pt; font-weight: 700; letter-spacing: 0.09em;
+  text-transform: uppercase; color: #8a5a06;
+  flex: 0 0 auto;
+}
+.top .round {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 5.8pt; letter-spacing: 0.03em; text-transform: none;
+  border: 0.25mm solid #e8d3ab; border-radius: 1mm; padding: 0.5mm 1.4mm;
+  color: #16181d; background: #fff;
+}
+.content { padding: 2.8mm 3.4mm 2.4mm; flex: 1 1 auto; position: relative; z-index: 2;
+  display: flex; flex-direction: column; }
+h2 {
+  font-size: 10.8pt; line-height: 1.13; font-weight: 700;
+  margin: 0 0 1.5mm; color: #16181d; letter-spacing: -0.006em;
+}
+.obj {
+  font-size: 6.5pt; line-height: 1.25; color: #c07d0a; font-weight: 700;
+  margin: 0 0 1.6mm;
+}
+.body { font-size: 7.1pt; line-height: 1.3; color: #252a33; margin: 0 0 1.4mm; }
+.small { font-size: 6.2pt; line-height: 1.3; color: #5c6570; }
+.pips { display: inline-flex; gap: 1mm; vertical-align: -0.3mm; margin-left: 1mm; }
+.pip { width: 2.3mm; height: 2.3mm; border-radius: 50%; border: 0.25mm solid #e8d3ab; }
+.pip.on { background: #c07d0a; border-color: #c07d0a; }
+.watermark {
+  position: absolute; right: 2.4mm; bottom: 23mm; z-index: 1;
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 58pt; font-weight: 700; line-height: 1;
+  color: #c07d0a; opacity: 0.10; letter-spacing: -0.04em;
+}
+.bottom {
+  flex: 0 0 auto;
+  background: #c07d0a; color: #fff;
+  padding: 2.2mm 3.4mm;
+  display: flex; justify-content: space-between; align-items: center; gap: 2mm;
+  font-size: 5.8pt; line-height: 1.25; letter-spacing: 0.02em;
+}
+.bottom .big {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 10pt; font-weight: 700; color: #fff; white-space: nowrap;
+}
+.bottom .big small { font-size: 5.6pt; font-weight: 600; letter-spacing: 0.06em; margin-left: 0.6mm; }
+.bottom .ghostbig {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 8.6pt; font-weight: 700; color: #c07d0a;
+  background: #fff; border-radius: 1.2mm; padding: 0.9mm 1.8mm; white-space: nowrap;
+}
+.rules { margin-top: auto; padding-top: 1.8mm; border-top: 0.2mm solid #d5dce6;
+  font-size: 5.9pt; line-height: 1.28; color: #5c6570; }
+.idline { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 5.2pt; color: #5c6570; letter-spacing: 0.04em; margin-top: 1.2mm; }
+</style></head>
+<body>
+<section class="sheet"><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 1</span></div>
+  <div class="content">
+    <h2>Mail gateway</h2>
+    <p class="body">3 messages to staff blocked: attachment type not allowed (sender &#x27;invoicing@coyle-mec.com&#x27;)</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">1</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 1<br>not for participants</span>
+    <span class="ghostbig">B-A-1</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 1</span></div>
+  <div class="content">
+    <h2>Helpdesk ticket</h2>
+    <p class="body">Coyle Mechanical IT asks whether &#x27;a phishing email we saw&#x27; should worry you</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">1</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 1<br>not for participants</span>
+    <span class="ghostbig">B-A-2</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 2</span></div>
+  <div class="content">
+    <h2>Vendor portal</h2>
+    <p class="body">Successful login for coyle-ftp from a residential ISP in a country with no Coyle staff, 02:14 local</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">2</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 2<br>not for participants</span>
+    <span class="ghostbig">B-A-3</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 2</span></div>
+  <div class="content">
+    <h2>WAF</h2>
+    <p class="body">POST /vendor/upload with content-type mismatch and a .aspx body, HTTP 200</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">2</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 2<br>not for participants</span>
+    <span class="ghostbig">B-A-4</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 3</span></div>
+  <div class="content">
+    <h2>Active Directory</h2>
+    <p class="body">coyle-ftp authenticated to NL-FS-04 (file server), first time in 90 days</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">3</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 3<br>not for participants</span>
+    <span class="ghostbig">B-A-5</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 3</span></div>
+  <div class="content">
+    <h2>Active Directory</h2>
+    <p class="body">PerfAssure-Svc created and added to Domain Admins, 11 minutes apart, 03:40</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">3</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 3<br>not for participants</span>
+    <span class="ghostbig">B-A-6</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 4</span></div>
+  <div class="content">
+    <h2>EDR (alert-only)</h2>
+    <p class="body">possvc32.exe on 6 POS terminals wrote 4 MB then opened SMB to an internal host</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">4</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 4<br>not for participants</span>
+    <span class="ghostbig">B-A-7</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 4</span></div>
+  <div class="content">
+    <h2>DLP</h2>
+    <p class="body">2.1 GB written to \\NL-FS-04\staging$ outside the backup window</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">4</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 4<br>not for participants</span>
+    <span class="ghostbig">B-A-8</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 5</span></div>
+  <div class="content">
+    <h2>Firewall</h2>
+    <p class="body">Outbound FTP to 3 first-seen external IPs, 2.4 GB over 6 hours</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">5</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 5<br>not for participants</span>
+    <span class="ghostbig">B-A-9</span>
+  </div>
+</article></section><section class="sheet"><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 4</span></div>
+  <div class="content">
+    <h2>POS fleet monitor</h2>
+    <p class="body">40 terminals report timeout contacting the update server</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">4</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 4<br>not for participants</span>
+    <span class="ghostbig">B-A-10</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 3</span></div>
+  <div class="content">
+    <h2>Identity</h2>
+    <p class="body">6 failed logins for a store manager over 40 minutes</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">3</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 3<br>not for participants</span>
+    <span class="ghostbig">B-A-11</span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>White · alert</span><span class="round">round 5</span></div>
+  <div class="content">
+    <h2>SIEM</h2>
+    <p class="body">Excessive DNS queries from a warehouse subnet</p>
+    <p class="small">triage 1 h · deep dive +3 h</p>
+    <p class="rules">White reads these in order at the start of the round. Blue cannot
+    look ahead, and an alert nobody triaged still happened.</p>
+  </div>
+  <div class="watermark">5</div>
+  <div class="bottom">
+    <span>read aloud at the start of round 5<br>not for participants</span>
+    <span class="ghostbig">B-A-12</span>
+  </div>
+</article><div></div><div></div><div></div><div></div><div></div><div></div></section>
+
+</body></html>

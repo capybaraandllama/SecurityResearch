@@ -61,7 +61,9 @@ public timeline on a whiteboard).
 **Materials to print or copy:**
 
 * `PARTICIPANT-PACK.md` — one per participant.
-* `red-cards.csv` — one per Red player, or a single sheet for the cell.
+* `cards/red-deck.pdf` — 12 capability cards, print on red stock, one deck per table.
+* `cards/blue-actions.pdf` — 11 action cards, print on blue stock.
+* `cards/blue-alerts.pdf` — 12 alert cards, **White only**, print on cream or amber stock.
 * `blue-alerts.csv` — **White only**; give Blue the alerts round by round, not
   as a list. A full queue in Blue's hands turns the game into a sorting
   exercise.

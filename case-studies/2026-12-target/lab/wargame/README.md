@@ -16,6 +16,7 @@ Fictional retailer, real mechanism, paper only.
 | `AAR-TEMPLATE.md` | both cells | the one-page after-action review they hand in |
 | `scenario-clock.svg` / `.png` | everyone | the five rounds, the clock strip and the injects — safe to project at the table |
 | `debrief-timeline.svg` / `.png` | **White only** | the historical timeline: attacker phases, the defender signals, the twelve-day band |
+| `cards/` | one deck per cell | printable card decks — red capability, blue actions, White alerts — generated from the CSVs; `cards/README.md` has the print settings |
 
 Read `ORGANIZER-GUIDE.md` first if you are running it. If you are playing, read
 `PARTICIPANT-PACK.md` and nothing else.

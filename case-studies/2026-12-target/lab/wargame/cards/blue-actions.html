@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Blue deck — action cards</title>
+<style>
+@page { size: A4; margin: 6mm; }
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #fff; font-family: 'Helvetica Neue',Helvetica,Arial,sans-serif; }
+.sheet {
+  display: grid;
+  grid-template-columns: repeat(3, 63.5mm);
+  grid-auto-rows: 88.9mm;
+  gap: 3mm;
+  page-break-after: always;
+  break-after: page;
+}
+.sheet:last-child { page-break-after: auto; break-after: auto; }
+.card {
+  position: relative;
+  width: 63.5mm; height: 88.9mm;
+  border: 0.3mm solid #bcd0f2;
+  border-radius: 2.6mm;
+  display: flex; flex-direction: column;
+  overflow: hidden;
+  break-inside: avoid;
+  background: #fff;
+}
+.top {
+  background: #eff5ff;
+  padding: 2.6mm 3.4mm 2.2mm;
+  display: flex; justify-content: space-between; align-items: baseline;
+  font-size: 5.6pt; font-weight: 700; letter-spacing: 0.09em;
+  text-transform: uppercase; color: #1550b3;
+  flex: 0 0 auto;
+}
+.top .round {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 5.8pt; letter-spacing: 0.03em; text-transform: none;
+  border: 0.25mm solid #bcd0f2; border-radius: 1mm; padding: 0.5mm 1.4mm;
+  color: #16181d; background: #fff;
+}
+.content { padding: 2.8mm 3.4mm 2.4mm; flex: 1 1 auto; position: relative; z-index: 2;
+  display: flex; flex-direction: column; }
+h2 {
+  font-size: 10.8pt; line-height: 1.13; font-weight: 700;
+  margin: 0 0 1.5mm; color: #16181d; letter-spacing: -0.006em;
+}
+.obj {
+  font-size: 6.5pt; line-height: 1.25; color: #1f6feb; font-weight: 700;
+  margin: 0 0 1.6mm;
+}
+.body { font-size: 7.1pt; line-height: 1.3; color: #252a33; margin: 0 0 1.4mm; }
+.small { font-size: 6.2pt; line-height: 1.3; color: #5c6570; }
+.pips { display: inline-flex; gap: 1mm; vertical-align: -0.3mm; margin-left: 1mm; }
+.pip { width: 2.3mm; height: 2.3mm; border-radius: 50%; border: 0.25mm solid #bcd0f2; }
+.pip.on { background: #1f6feb; border-color: #1f6feb; }
+.watermark {
+  position: absolute; right: 2.4mm; bottom: 23mm; z-index: 1;
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 58pt; font-weight: 700; line-height: 1;
+  color: #1f6feb; opacity: 0.10; letter-spacing: -0.04em;
+}
+.bottom {
+  flex: 0 0 auto;
+  background: #1f6feb; color: #fff;
+  padding: 2.2mm 3.4mm;
+  display: flex; justify-content: space-between; align-items: center; gap: 2mm;
+  font-size: 5.8pt; line-height: 1.25; letter-spacing: 0.02em;
+}
+.bottom .big {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 10pt; font-weight: 700; color: #fff; white-space: nowrap;
+}
+.bottom .big small { font-size: 5.6pt; font-weight: 600; letter-spacing: 0.06em; margin-left: 0.6mm; }
+.bottom .ghostbig {
+  font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 8.6pt; font-weight: 700; color: #1f6feb;
+  background: #fff; border-radius: 1.2mm; padding: 0.9mm 1.8mm; white-space: nowrap;
+}
+.rules { margin-top: auto; padding-top: 1.8mm; border-top: 0.2mm solid #d5dce6;
+  font-size: 5.9pt; line-height: 1.28; color: #5c6570; }
+.idline { font-family: ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; font-size: 5.2pt; color: #5c6570; letter-spacing: 0.04em; margin-top: 1.2mm; }
+</style></head>
+<body>
+<section class="sheet"><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">1 h</span></div>
+  <div class="content">
+    <h2>Triage an alert</h2>
+    <p class="body">Reads the alert, records a disposition</p>
+    <p class="small">no business cost</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">1</div>
+  <div class="bottom">
+    <span>no business cost<br>blue deck · actions</span>
+    <span class="big">1<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">3 h</span></div>
+  <div class="content">
+    <h2>Deep-dive an alert</h2>
+    <p class="body">Pull logs, session data, packet capture for one alert</p>
+    <p class="small">no business cost</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">3</div>
+  <div class="bottom">
+    <span>no business cost<br>blue deck · actions</span>
+    <span class="big">3<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">2 h</span></div>
+  <div class="content">
+    <h2>Preserve evidence</h2>
+    <p class="body">Image the server, export AD logs, hash everything</p>
+    <p class="small">no business cost</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">2</div>
+  <div class="bottom">
+    <span>no business cost<br>blue deck · actions</span>
+    <span class="big">2<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">5 h</span></div>
+  <div class="content">
+    <h2>Contain one host or account</h2>
+    <p class="body">Disable the account or isolate the host</p>
+    <p class="small">business: One store offline until cleaned</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">5</div>
+  <div class="bottom">
+    <span>business: One store offline until cleaned<br>blue deck · actions</span>
+    <span class="big">5<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">4 h</span></div>
+  <div class="content">
+    <h2>Rotate all vendor credentials</h2>
+    <p class="body">Disable and re-issue the vendor&#x27;s access</p>
+    <p class="small">business: Vendor cannot submit invoices this week</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">4</div>
+  <div class="bottom">
+    <span>business: Vendor cannot submit invoices this week<br>blue deck · actions</span>
+    <span class="big">4<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">2 h</span></div>
+  <div class="content">
+    <h2>Turn on EDR block mode</h2>
+    <p class="body">Change alert-only to block, fleet-wide</p>
+    <p class="small">business: Risk of stopping POS on a false positive</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">2</div>
+  <div class="bottom">
+    <span>business: Risk of stopping POS on a false positive<br>blue deck · actions</span>
+    <span class="big">2<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">2 h</span></div>
+  <div class="content">
+    <h2>Hunt for new privileged accounts</h2>
+    <p class="body">Sweep AD for accounts created in the last 14 days</p>
+    <p class="small">no business cost</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">2</div>
+  <div class="bottom">
+    <span>no business cost<br>blue deck · actions</span>
+    <span class="big">2<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">6 h</span></div>
+  <div class="content">
+    <h2>Block or whitelist egress</h2>
+    <p class="body">Deny outbound FTP except to named hosts</p>
+    <p class="small">business: Some vendor integrations break</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">6</div>
+  <div class="bottom">
+    <span>business: Some vendor integrations break<br>blue deck · actions</span>
+    <span class="big">6<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">12 h</span></div>
+  <div class="content">
+    <h2>Segment the vendor network</h2>
+    <p class="body">Spanning rounds: separate vendor access from the cardholder zone</p>
+    <p class="small">business: Vendor loses remote support for a week</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">12</div>
+  <div class="bottom">
+    <span>business: Vendor loses remote support for a week<br>blue deck · actions</span>
+    <span class="big">12<small>h</small></span>
+  </div>
+</article></section><section class="sheet"><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">4 h</span></div>
+  <div class="content">
+    <h2>Notify card networks and counsel</h2>
+    <p class="body">Open the disclosure clock deliberately</p>
+    <p class="small">business: Legal and PR exposure start now</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">4</div>
+  <div class="bottom">
+    <span>business: Legal and PR exposure start now<br>blue deck · actions</span>
+    <span class="big">4<small>h</small></span>
+  </div>
+</article><article class="card">
+  <div class="top"><span>Blue · action</span><span class="round">3 h</span></div>
+  <div class="content">
+    <h2>Audit the vendor&#x27;s access scope</h2>
+    <p class="body">Read what the vendor account can actually reach</p>
+    <p class="small">no business cost</p>
+    <p class="rules">14 analyst-hours a round. Nothing carries over: an hour you do not
+    spend is an hour you did not use.</p>
+  </div>
+  <div class="watermark">3</div>
+  <div class="bottom">
+    <span>no business cost<br>blue deck · actions</span>
+    <span class="big">3<small>h</small></span>
+  </div>
+</article><div></div><div></div><div></div><div></div><div></div><div></div><div></div></section>
+
+</body></html>

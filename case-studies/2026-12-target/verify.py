@@ -22,6 +22,7 @@ import re
 import sys
 import zipfile
 import xml.etree.ElementTree as ET
+import html as html_mod
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 failures = []
@@ -212,6 +213,43 @@ def check_figures():
     notes.append(f"figures: {len(seen)} SVG parsed")
 
 
+def check_cards():
+    """Each printable deck must be regenerated from its CSV: same number of
+    cards, every identifier present, and a PDF that is actually a PDF. Card
+    decks drift silently — the HTML keeps looking fine while the game data has
+    moved on — so count and match rather than eyeballing."""
+    cards_dir = os.path.join(HERE, "lab", "wargame", "cards")
+    decks = [("red-deck.html", "red-cards.csv", "card"),
+             ("blue-actions.html", "blue-actions.csv", "action"),
+             ("blue-alerts.html", "blue-alerts.csv", "alert")]
+    for html_name, csv_name, id_col in decks:
+        html_path = os.path.join(cards_dir, html_name)
+        csv_path = os.path.join(HERE, "lab", "wargame", csv_name)
+        if not os.path.exists(html_path):
+            fail(f"cards/{html_name}: missing (run cards/build-cards.py)")
+            continue
+        html = open(html_path, encoding="utf-8").read()
+        with open(csv_path, newline="", encoding="utf-8") as f:
+            rows = list(csv.DictReader(f))
+        made = html.count('<article class="card">')
+        if made != len(rows):
+            fail(f"cards/{html_name}: {made} cards rendered, {len(rows)} rows in {csv_name}")
+        if id_col == "action":
+            for r in rows:
+                if html_mod.escape(r["action"]) not in html:
+                    fail(f"cards/{html_name}: action '{r['action']}' missing")
+        else:
+            for r in rows:
+                if r[id_col] not in html:
+                    fail(f"cards/{html_name}: id {r[id_col]} missing")
+        pdf_path = html_path[:-5] + ".pdf"
+        if not os.path.exists(pdf_path):
+            fail(f"cards/{os.path.basename(pdf_path)}: missing")
+        elif open(pdf_path, "rb").read(5) != b"%PDF-":
+            fail(f"cards/{os.path.basename(pdf_path)}: not a PDF")
+    notes.append(f"cards: {len(decks)} decks match their CSVs")
+
+
 def main():
     if not os.path.exists(os.path.join(HERE, "README.md")):
         print("FAIL: run this from the case-study directory")
@@ -223,6 +261,7 @@ def main():
     check_timeline()
     check_wargame_xrefs()
     check_figures()
+    check_cards()
 
     for n in notes:
         print(f"  .. {n}")
