@@ -1,0 +1,38 @@
+title: Node.js web server writes an executable into a temporary directory (React2Shell stager)
+id: 3d1c9b62-8f5a-4e0e-9d5a-2b7c41e6f002
+status: experimental
+description: >
+  The file-based payloads delivered through React2Shell fetch a dropper with
+  curl or wget and run it from /tmp, /var/tmp or /dev/shm. The parent is the
+  Node.js server process. GreyNoise's January 2026 telemetry shows this pattern
+  carrying XMRig binaries and reverse-shell one-liners.
+references:
+  - https://www.greynoise.io/blog/react2shell-exploitation-consolidates
+  - https://defusedcyber.com/react2shell-exploitation-honeypot-analysis
+author: CPSC 1045 security module
+date: 2026/12/28
+tags:
+  - attack.execution
+  - attack.t1105
+  - cve.2025.55182
+logsource:
+  category: file_event
+  product: linux
+detection:
+  parent_node:
+    Image|endswith:
+      - '/node'
+      - '/nodejs'
+  temp_path:
+    TargetFilename|startswith:
+      - '/tmp/'
+      - '/var/tmp/'
+      - '/dev/shm/'
+  condition: parent_node and temp_path
+fields:
+  - TargetFilename
+  - Image
+  - CommandLine
+falsepositives:
+  - Node applications that legitimately stage uploads or caches in /tmp; baseline the filenames before enabling
+level: medium

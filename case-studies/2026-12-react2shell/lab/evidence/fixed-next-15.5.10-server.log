@@ -1,0 +1,16 @@
+npm notice run react2shell-range@1.0.0 npx
+npm notice run 'next' start -p 3000
+   ▲ Next.js 15.5.10
+   - Local:        http://localhost:3000
+   - Network:      http://192.168.50.241:3000
+
+ ✓ Starting...
+ ✓ Ready in 185ms
+[Error: Failed to find Server Action "e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c". This request might be from an older or newer deployment.
+Read more: https://nextjs.org/docs/messages/failed-to-find-server-action]
+[Error: Failed to find Server Action "e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c". This request might be from an older or newer deployment.
+Read more: https://nextjs.org/docs/messages/failed-to-find-server-action]
+[Error: Failed to find Server Action "e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c". This request might be from an older or newer deployment.
+Read more: https://nextjs.org/docs/messages/failed-to-find-server-action]
+[Error: Failed to find Server Action "e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c". This request might be from an older or newer deployment.
+Read more: https://nextjs.org/docs/messages/failed-to-find-server-action]

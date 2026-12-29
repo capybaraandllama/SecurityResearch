@@ -14,6 +14,8 @@
 !case-studies/2026-12-php2shell/lab/detection/sample-access.log
 !case-studies/2026-12-php2shell/lab/detection/sample-error.log
 !case-studies/2026-12-php2shell/lab/evidence/*.log
+!case-studies/2026-12-react2shell/lab/detection/sample-access.log
+!case-studies/2026-12-react2shell/lab/evidence/*.log
 
 # python
 __pycache__/

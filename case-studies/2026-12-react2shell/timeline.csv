@@ -1,0 +1,15 @@
+date,event,status,source
+2025-11-29,Lachlan Davidson reports the vulnerability through Meta Bug Bounty,confirmed,01
+2025-11-30,Meta confirms and starts work with the React team on a fix,confirmed,01
+2025-12-01,Fix written; hosting providers and open-source projects engaged to validate and mitigate,confirmed,01
+2025-12-03,Patches published to npm and CVE-2025-55182 disclosed with CVSS 10.0; Next.js files CVE-2025-66478 for the same bug,confirmed,01 03 05
+2025-12-04,Canadian Centre for Cyber Security publishes alert AL25-018; AWS attributes attempts to China-nexus groups Earth Lamia and Jackpot Panda,confirmed,04 09
+2025-12-04,Fingerprinting attempts observed at Bitsight honeypots,confirmed,12
+2025-12-05,Public exploit payload circulates; first compromises timestamped 06:00 UTC by Wiz; exploitation attempts observed at Bitsight,confirmed,07 12
+2025-12-06,Next.js advises rotating secrets for any app online and unpatched at 2025-12-04 13:00 PT; fix-react2shell-next released,confirmed,05
+2025-12-08,362 unique source IPs observed; 152 carrying analysable payloads,confirmed,10
+2025-12-09,68k React2Shell requests at Bitsight honeypots; ~7% carrying malicious payloads; botnets and miners adopt it,confirmed,12
+2025-12-11,CVE-2025-55183 (source exposure) and CVE-2025-55184 / CVE-2025-67779 (DoS) disclosed,confirmed,06
+2026-01-07,"8.1M attack sessions; 8,163 source IPs across 1,071 ASNs and 101 countries; 70k+ payloads",confirmed,10
+2026-01-26,CVE-2026-23864 (DoS) added to the React advisory,confirmed,01 06
+2026-02-02,Two IPs account for 56% of exploitation traffic; XMRig and reverse shells on port 12323,confirmed,11

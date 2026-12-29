@@ -1,0 +1,15 @@
+# Synthetic mixed access log for the React2Shell lab.
+# Format: nginx combined + next_action=$http_next_action (see triage script).
+# IPs in 203.0.113.0/24 and 198.51.100.0/24 are documentation ranges and stand in
+# for real sources; the exploit lines reproduce the status and body sizes we
+# captured from the lab range (see ../evidence/).
+203.0.113.10 - - [28/Dec/2026:09:14:02 -0800] "GET / HTTP/1.1" 200 4213 "https://example.edu/" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" next_action=
+203.0.113.10 - - [28/Dec/2026:09:14:19 -0800] "POST / HTTP/1.1" 200 186 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" next_action=7f3c1a9e2b4d6c8a0e1f2a3b4c5d6e7f
+198.51.100.7 - - [28/Dec/2026:09:15:41 -0800] "POST / HTTP/1.1" 500 68 "-" "react2shell-lab/1.0 (class range)" next_action=e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c
+198.51.100.7 - - [28/Dec/2026:09:15:44 -0800] "POST / HTTP/1.1" 500 252 "-" "python-requests/2.32.3" next_action=e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c
+198.51.100.88 - - [28/Dec/2026:09:16:02 -0800] "POST /_next/server-actions HTTP/1.1" 500 71 "-" "Go-http-client/1.1" next_action=x
+203.0.113.44 - - [28/Dec/2026:09:16:10 -0800] "GET /_next/static/chunks/main-app.js HTTP/1.1" 200 51204 "https://example.edu/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" next_action=
+198.51.100.201 - - [28/Dec/2026:09:17:00 -0800] "POST /_next/webpack-hmr HTTP/1.1" 404 24 "-" "Assetnote/1.0.0" next_action=1
+203.0.113.10 - - [28/Dec/2026:09:18:33 -0800] "GET /favicon.ico HTTP/1.1" 200 15406 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" next_action=
+198.51.100.7 - - [28/Dec/2026:09:19:05 -0800] "POST / HTTP/1.1" 500 62 "-" "react2shell-lab/1.0 (class range)" next_action=e63e4f1c9f0a4b8d9c2e7a1b3d5f7a9c
+203.0.113.10 - - [28/Dec/2026:09:21:47 -0800] "GET /favicon.login.ico?cmd=id HTTP/1.1" 200 41 "-" "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" next_action=

@@ -1,0 +1,47 @@
+title: Node.js web server spawns a shell or downloader (React2Shell post-exploitation)
+id: 3d1c9b62-8f5a-4e0e-9d5a-2b7c41e6f001
+status: experimental
+description: >
+  A Node.js process serving HTTP spawns a shell, a downloader or a coinminer
+  binary. React2Shell runs inside the server process through the Flight decoder,
+  so the child is a descendant of the web server itself rather than of a
+  deployment or CI job. This is the step the in-memory variants avoid.
+references:
+  - https://wiz.io/blog/nextjs-cve-2025-55182-react2shell-deep-dive
+  - https://www.cyber.gc.ca/en/alerts-advisories/al25-018-vulnerability-affecting-react-server-components-cve-2025-55182
+author: CPSC 1045 security module
+date: 2026/12/28
+tags:
+  - attack.execution
+  - attack.t1059.004
+  - cve.2025.55182
+logsource:
+  category: process_creation
+  product: linux
+detection:
+  parent_node:
+    ParentImage|endswith:
+      - '/node'
+      - '/nodejs'
+  child_shell:
+    Image|endswith:
+      - '/sh'
+      - '/bash'
+      - '/dash'
+      - '/zsh'
+      - '/curl'
+      - '/wget'
+  child_binary_in_tmp:
+    Image|startswith:
+      - '/tmp/'
+      - '/var/tmp/'
+      - '/dev/shm/'
+  condition: parent_node and (child_shell or child_binary_in_tmp)
+fields:
+  - CommandLine
+  - ParentCommandLine
+  - User
+falsepositives:
+  - npm postinstall and other build steps run shells under node during deploys; scope to the running server's process tree, not to every node on the host
+  - Health checks that shell out from a Node supervisor
+level: high

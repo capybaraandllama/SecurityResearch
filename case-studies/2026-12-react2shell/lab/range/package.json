@@ -1,0 +1,15 @@
+{
+  "name": "react2shell-range",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Deliberately vulnerable Next.js app for the React2Shell lab. Never expose this.",
+  "scripts": {
+    "build": "next build",
+    "start": "next start -p 3000"
+  },
+  "dependencies": {
+    "next": "^15.5.10",
+    "react": "^19.1.2",
+    "react-dom": "^19.1.2"
+  }
+}

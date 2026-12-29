@@ -1,0 +1,12 @@
+React2Shell lab — patched-side transcript
+captured: 2026-12-28T18:16:42-07:00
+range: next v15.5.10, react 19.1.2, node v26.15.1
+server: npx next start -p 3000 (production build)
+
+=== mode=arith ===
+HTTP 404
+Server action not found.
+
+=== mode=cmd ===
+HTTP 404
+Server action not found.
