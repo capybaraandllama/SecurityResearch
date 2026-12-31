@@ -28,3 +28,4 @@ __pycache__/
 *.swp
 .idea/
 .vscode/
+case-studies/*/sources/_rows*.json

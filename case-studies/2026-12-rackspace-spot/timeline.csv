@@ -1,0 +1,10 @@
+date,event,status,source
+2024-03-19,"Rackspace introduces SPOT: an auction market for cloud servers, delivered as managed Kubernetes clusters",confirmed (Rackspace press release),7
+2026-11-16,"The earliest date customers were later told to review access logs back to, which is the earliest window the company put on possible activity","confirmed (Rackspace's instruction, quoted in reporting)",2
+2026-11-17,"About 00:20 to 22:00 UTC: an unauthorized party uses leaked credentials to access parts of Rackspace Spot, acting as legitimate users to create pods, read Kubernetes Secrets and list nodes and volumes","confirmed (Rackspace's notification, quoted)",1 3
+2026-11-18,Rackspace learns of the intrusion from a customer report and confirms that customer's organization was affected the same day; access to the administration console is disabled while the platform is secured,"confirmed (Rackspace, quoted)",1 2 6
+2026-11-21,"Affected customers are notified; Rackspace says it has revoked affected tokens and sessions, removed the unauthorized pods, rotated keys, and strengthened access controls; service is restored after an extended console outage","confirmed (Rackspace, quoted)",1 2 6
+2026-11-24,"A notice on the Spot status page announces the wind-down: the service will be discontinued on 8 December 2026 at 17:00 Central, remaining workloads terminated and data no longer accessible; all Spot customers, notified or not, are told to treat tokens, kubeconfigs and Secrets as compromised","confirmed (Rackspace notice, quoted)",2 4
+2026-11-26,"The duration is reported publicly as almost 22 hours, and the notification's own warning that the actor could read any Secret and any Spot API or refresh token is published",reported (The Register),3
+2026-12-08,17:00 Central (23:00 UTC): the service is terminated and customer data is no longer accessible,"confirmed (Rackspace notice, quoted) — reported as having taken effect",2 4
+2026-12-31,"Both Spot hostnames fail to resolve, 23 days after termination; no SEC filing about the incident exists in the 2026 filing record",confirmed (this study's checks),8 9
