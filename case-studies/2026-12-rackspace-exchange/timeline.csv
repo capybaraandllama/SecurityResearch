@@ -1,0 +1,25 @@
+date,event,status,source
+2022-06-01,Play (also called Playcrypt) begins the activity the FBI later dates from June 2022 (month precision),"confirmed (government advisory, revised 2025)",7
+2022-11-08,Microsoft ships the November 2022 Exchange security updates; CrowdStrike later finds the OWASSRF chain cannot be replicated against a server carrying KB5019758,confirmed (vendor research),8 9
+2022-11-09,"NVD publishes CVE-2022-41080, an Exchange elevation-of-privilege flaw: Microsoft scores it 8.8 with PR:L, NVD later scores it 9.8 with PR:N",confirmed (NVD record),13
+2022-12-02,"02:49 EST: Rackspace's first status entry, ""We are investigating an issue that is affecting our Hosted Exchange environments""",confirmed (Rackspace),1
+2022-12-02,Rackspace powers down and disconnects the Hosted Exchange environment; customers lose email and OWA access,"confirmed (Rackspace, stated 12-03)",1
+2022-12-02,"20:19 EST: Rackspace offers every customer free Microsoft 365 Exchange Plan 1 licences ""until further notice""",confirmed (Rackspace),1
+2022-12-03,"01:57 EST: the outage is confirmed as a security incident, with no estimate for restoration",confirmed (Rackspace),1
+2022-12-05,"A class action is filed in the Western District of Texas (Stephenson et al., 5:22-cv-01296) alleging negligence and breach of contract",confirmed (court record),15
+2022-12-05,Rackspace reports thousands of customers restored on Microsoft 365 and says it is telephoning every Hosted Exchange customer,confirmed (Rackspace),1
+2022-12-06,Rackspace confirms the incident was ransomware; an 8-K is filed and a press release puts the business at about $30 million of annual revenue,"confirmed (Rackspace, SEC)",1 2 4
+2022-12-07,"Rackspace's own FAQ answers ""Was this ransomware? Yes."" while the investigation continues",confirmed (Rackspace),1
+2022-12-09,"Second 8-K: CrowdStrike named, Hosted Exchange put at about 1% of total annual revenue, cybersecurity insurance cited, and the incident described as ""quickly contained""",confirmed (SEC),5
+2022-12-09,Rackspace reports more than two-thirds of Hosted Exchange customers back on email,claimed (Rackspace's own count),1
+2022-12-13,An incident landing page is launched; the status thread links to it from this date,confirmed (Rackspace),1
+2022-12-14,"CrowdStrike confirms the attack was limited to Hosted Exchange, with no attacker activity seen since 2 December; Rackspace confirms a financially motivated actor","confirmed (CrowdStrike, Rackspace)",1
+2022-12-20,"CrowdStrike publishes its OWASSRF analysis, naming the Play intrusions its investigators had been working",confirmed (vendor research),8 9
+2022-12-21,Rackspace begins handing recovered PST files to customers through its portal,confirmed (Rackspace),1
+2023-01-05,"Forensic investigation concludes: the actor is Play and initial access came through ""a previously unknown security exploit ... associated with CVE-2022-41080""; the ProxyNotShell explanation is stated to be ""not accurate""",confirmed (Rackspace),1
+2023-01-05,"Of nearly 30,000 Hosted Exchange customers, the actor accessed a PST of 27 customers; Rackspace reports no evidence of viewing or misuse","claimed (Rackspace, citing CrowdStrike)",1 11
+2023-01-05,"Rackspace states Hosted Exchange ""will not be rebuilt as a go-forward service offering"" and closes the status thread",confirmed (Rackspace),1
+2023-03-01,"The FY2022 10-K records a $129.3 million goodwill impairment in the Apps & Cross Platform unit after the market-capitalisation decline that followed the incident, and several lawsuits pending (month precision)",confirmed (SEC filing),6
+2023-12-18,"CISA, the FBI and international partners publish the joint advisory on Play ransomware (AA23-352A); last revised 2025-06-04",confirmed (government advisory),7
+2025-05-01,As of May 2025 the FBI was aware of approximately 900 entities exploited by Play (month precision),confirmed (government advisory),7
+2026-12-31,Both of Rackspace's own incident pages return HTTP 404; the vendor's account now survives only in the status thread and the filings,confirmed (this archive),16
