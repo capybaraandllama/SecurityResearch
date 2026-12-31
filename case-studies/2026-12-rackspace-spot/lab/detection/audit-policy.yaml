@@ -1,0 +1,51 @@
+# Audit policy for the Rackspace Spot detection lab.
+#
+# The policy decides what the API server writes down, and the choices here are the first
+# lesson: an audit log is only as useful as the level it records at, and a level that is
+# too generous writes secrets into a file that people email to each other.
+#
+#   Metadata         who asked, for what, when, and the result. No request body, no response.
+#   Request          ... plus the object the client sent.
+#   RequestResponse  ... plus the object sent and the object returned.
+#
+# Kubernetes evaluates the rules in order and the **first match wins**, so the specific
+# rules go above the catch-all.
+apiVersion: audit.k8s.io/v1
+kind: Policy
+omitStages:
+  # RequestReceived only says "a request arrived", which the ResponseComplete event repeats.
+  - RequestReceived
+
+rules:
+  # Secrets are recorded at Metadata on purpose.
+  # At RequestResponse the API server writes the response the *client asked for* into the
+  # audit log. Measured while building this lab: `kubectl get secret` produces a server-side
+  # Table with no data in it, and a raw `curl` with the same token produces the Secret
+  # itself, base64 and all. The log therefore becomes a credential store for whichever
+  # clients use the raw API — a worse problem than the one it was meant to catch. For the
+  # questions this lab asks (who read which Secret, when) Metadata is enough.
+  - level: Metadata
+    resources:
+      - group: ""
+        resources: ["secrets"]
+
+  # Pod creation is recorded in full: the request body carries the pod's name and image,
+  # which is what turns a "create" into evidence of a workload planted by an intruder.
+  # `pods/exec` and `serviceaccounts/token` are here because they are the next thing an
+  # intruder reaches for, and both are noisy if left at Metadata only.
+  - level: RequestResponse
+    verbs: ["create", "update", "patch"]
+    resources:
+      - group: ""
+        resources: ["pods", "pods/exec", "serviceaccounts/token"]
+
+  # The cluster-scoped lists an intruder runs to size the estate. Metadata is enough:
+  # the verb, the resource and the principal are the whole signal.
+  - level: Metadata
+    verbs: ["list", "watch", "get"]
+    resources:
+      - group: ""
+        resources: ["nodes", "persistentvolumes", "persistentvolumeclaims"]
+
+  # Everything else — including the API server's own watch traffic — is one line each.
+  - level: Metadata

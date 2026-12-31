@@ -147,18 +147,20 @@ Why this incident and not another:
   infrastructure beyond one IP range, and no numbers. A study has to be honest that most real
   incidents hand you a paragraph and a deadline.
 
-**What the study would contain, if it goes ahead**
+**What the study now contains**
 
-1. `lab/LAB-GUIDE.md` — build a local Kubernetes cluster with audit logging to a file; replay the
-   API sequence (create pod with each prefix, read every Secret, list nodes and volumes) from a
-   test address; hand the student the audit log and the IOC list; ask for the timeline of the
-   intrusion from the log alone, then compare it with `timeline.csv`.
-2. `lab/detection/` — a Kubernetes audit policy that captures the right verbs without drowning in
-   noise, a Sigma-style rule for "a service account reading Secrets across namespaces", a triage
-   script that takes an audit log and prints the pods created per namespace with their prefixes, and
-   a sample log set committed with the lab.
-3. `lab/TABLETOP.md` — the four decisions in §3, with the sourced answer for each and one
-   deliberately uncomfortable inject: the customer who cannot rotate because the console is down.
+1. `lab/LAB-GUIDE.md` — the 90-minute lab: boot a real `kube-apiserver` and `etcd` as unprivileged
+   processes with the audit policy this case needs, play the intruder with a legitimate credential,
+   then find the intrusion from the log alone. Seven exercises, weighted, with the answers written
+   into the guide.
+2. `lab/detection/` — the audit policy (with the reasoning for each level), the RBAC that models the
+   stolen credential, the replay, a triage script with 13 self-test assertions, two Sigma rules —
+   one behavioural, one indicator-based and deliberately breakable — the hunting queries with the
+   output each produced, and two logs: one real capture and one synthetic run with the indicators
+   removed. `lab-validate.sh` proves the parts hold together.
+3. Still to write: `lab/TABLETOP.md` — the four decisions in §3, with the sourced answer for each
+   and one deliberately uncomfortable inject: the customer who cannot rotate because the console is
+   down. The guide's Part 5 carries those questions as exercises in the meantime.
 4. Discussion: "leaked credentials" as a non-cause, and whether a 14-day migration deadline is
    treatment of customers or of the company's own risk.
 

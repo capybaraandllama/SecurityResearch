@@ -1,0 +1,16 @@
+# Run artefacts of the lab. The two logs that ARE committed are the samples:
+# detection/sample-audit.log (a real capture) and detection/sample-audit-synthetic.log.
+detection/.bin/
+detection/etcd-data/
+detection/certs/
+detection/audit/
+detection/tokens.csv
+detection/sa.key
+detection/sa.pub
+detection/apiserver.log
+detection/etcd.log
+detection/*.pid
+
+# The repo-level .gitignore drops every *.log; these two are evidence and are committed.
+!detection/sample-audit.log
+!detection/sample-audit-synthetic.log

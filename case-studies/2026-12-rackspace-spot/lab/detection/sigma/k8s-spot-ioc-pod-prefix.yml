@@ -1,0 +1,42 @@
+title: Kubernetes pod created with a published Rackspace Spot indicator prefix
+id: 7c88004d-4ca6-49d0-8aca-ebc46a1447c8
+status: experimental
+description: |
+  A pod is created whose name starts with one of the prefixes Rackspace published as
+  indicators of the November 2026 intrusion (`i1`, `glm-`, `probe`). This is the easy
+  rule, and it is here to be broken: the prefix is a property of that campaign's tooling,
+  not of the technique. LAB-GUIDE.md task 4 asks the reader to rename the pods and watch
+  this rule go quiet while the behaviour is unchanged -- which is why the behavioural rule
+  next to it exists.
+
+  `i1` is two characters and will match innocent names such as `i1proxy`; the rule is a
+  hunting lead, not an alert.
+references:
+  - ../../sources/01-bc-notification-2026-11-21.md
+  - ../../sources/02-bc-shutdown-2026-11-24.md
+author: CPSC security module — Rackspace Spot case study
+date: 2026/12/31
+tags:
+  - attack.execution
+  - attack.t1204
+logsource:
+  product: kubernetes
+  service: audit
+detection:
+  selection:
+    verb: create
+    objectRef.resource: pods
+  prefixes:
+    objectRef.name|startswith:
+      - i1
+      - glm-
+      - probe
+  condition: selection and prefixes
+fields:
+  - user.username
+  - objectRef.namespace
+  - objectRef.name
+  - requestObject.spec.containers
+falsepositives:
+  - Any workload whose generated name happens to start with i1 (two characters is short)
+level: high

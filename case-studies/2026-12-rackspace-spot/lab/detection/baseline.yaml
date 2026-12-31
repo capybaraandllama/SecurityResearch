@@ -1,0 +1,56 @@
+# What a healthy tenant looks like: a few Secrets worth stealing, and workloads with
+# ordinary names. The lab's audit log has to contain this, because a detection rule that
+# only ever sees the attacker is not a detection rule.
+apiVersion: v1
+kind: Secret
+metadata: {name: db-credentials, namespace: web}
+type: Opaque
+stringData: {password: not-a-real-secret}
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: stripe-api-key, namespace: web}
+type: Opaque
+stringData: {key: sk_test_not_a_real_key}
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: session-signing-key, namespace: web}
+type: Opaque
+stringData: {key: not-a-real-signing-key}
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: db-credentials, namespace: payments}
+type: Opaque
+stringData: {password: not-a-real-secret}
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: stripe-api-key, namespace: payments}
+type: Opaque
+stringData: {key: sk_test_not_a_real_key}
+---
+apiVersion: v1
+kind: Secret
+metadata: {name: session-signing-key, namespace: payments}
+type: Opaque
+stringData: {key: not-a-real-signing-key}
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: web-api-7f9c-x2m, namespace: web, labels: {app: web-api}}
+spec:
+  containers: [{name: web, image: "nginx:1.27"}]
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: web-api-7f9c-b7q, namespace: web, labels: {app: web-api}}
+spec:
+  containers: [{name: web, image: "nginx:1.27"}]
+---
+apiVersion: v1
+kind: Pod
+metadata: {name: payments-worker-5d8-pk4, namespace: payments, labels: {app: worker}}
+spec:
+  containers: [{name: worker, image: "nginx:1.27"}]

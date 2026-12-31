@@ -1,0 +1,120 @@
+# The lab's access model, applied before anything else.
+#
+# `spot-ops` stands in for a customer's stolen credential: a real principal with real,
+# limited rights, which is the point of the case. It can create and read pods, read
+# Secrets, and list the estate — nothing more. No rule here grants write access to
+# Secrets, so the intrusion never needs one.
+#
+# `monitor` is the false positive: a principal that reads Secrets every day and should
+# not be the finding.
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: web
+---
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: payments
+---
+# The access a Spot customer's automation holds: create and read pods, read secrets.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: spot-user
+  namespace: web
+rules:
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["create", "get", "list"]
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["get", "list"]
+  - apiGroups: [""]
+    resources: ["persistentvolumeclaims"]
+    verbs: ["list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: spot-user
+  namespace: web
+subjects:
+  - kind: User
+    name: spot-ops
+roleRef:
+  kind: Role
+  name: spot-user
+  apiGroup: rbac.authorization.k8s.io
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: spot-user
+  namespace: payments
+rules:
+  - apiGroups: [""]
+    resources: ["pods"]
+    verbs: ["create", "get", "list"]
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["get", "list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: spot-user
+  namespace: payments
+subjects:
+  - kind: User
+    name: spot-ops
+roleRef:
+  kind: Role
+  name: spot-user
+  apiGroup: rbac.authorization.k8s.io
+---
+# Cluster-scoped reconnaissance: what an intruder lists to size the estate.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRole
+metadata:
+  name: estate-lister
+rules:
+  - apiGroups: [""]
+    resources: ["nodes", "persistentvolumes"]
+    verbs: ["list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: ClusterRoleBinding
+metadata:
+  name: spot-ops-estate-lister
+subjects:
+  - kind: User
+    name: spot-ops
+roleRef:
+  kind: ClusterRole
+  name: estate-lister
+  apiGroup: rbac.authorization.k8s.io
+---
+# A different, legitimate principal that also reads secrets: the false positive.
+apiVersion: rbac.authorization.k8s.io/v1
+kind: Role
+metadata:
+  name: secret-reader
+  namespace: web
+rules:
+  - apiGroups: [""]
+    resources: ["secrets"]
+    verbs: ["get", "list"]
+---
+apiVersion: rbac.authorization.k8s.io/v1
+kind: RoleBinding
+metadata:
+  name: monitoring-reads-secrets
+  namespace: web
+subjects:
+  - kind: User
+    name: monitor
+roleRef:
+  kind: Role
+  name: secret-reader
+  apiGroup: rbac.authorization.k8s.io
